@@ -1,0 +1,2166 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<UNK_MEMBER_0x04BD672F>
+  <outfits>
+    <Item>
+      <name>META_OUTFIT_COLD_WEATHER</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>SLOD_FEMALE_JACKET</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="0.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_belt_003</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_BELT_003_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_BELT_003_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_BELT_003_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_boot_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_BOOT_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_BOOT_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_BOOT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_coat_001</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_COAT_001_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_COAT_001_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_COAT_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_eye_cap_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_eyebrows_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_EYEBROWS_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_EYEBROWS_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_EYEBROWS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_eyes_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_EYES_000_C0_000_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_gloves_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_GLOVES_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_GLOVES_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_GLOVES_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_hair_001</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="8"/>
+          <tint1 value="250"/>
+          <tint2 value="135"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_head_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_nude_upper_001</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_NUDE_UPPER_000_C0_000_AB</albedo>
+          <normal>HAND_FR1_000_C0_000_NM</normal>
+          <material>HAND_FR1_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_shawl_001</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_SHAWL_001_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_SHAWL_001_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_SHAWL_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_shirt_004</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_SHIRT_002_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_SHIRT_002_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_SHIRT_002_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_skirt_003</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_SKIRT_003_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_SKIRT_003_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_SKIRT_003_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_teeth_000</drawable>
+          <albedo>TEETH_STORY_0000_C0_000_AB</albedo>
+          <normal>TEETH_STORY_0000_C0_000_NM</normal>
+          <material>teeth_story_0000_c0_000_m</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="16009"/>
+          <value value="-0.10000000"/>
+        </Item>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.87000000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.40000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags>
+        <Item>0x92C43393</Item>
+        <Item>no_gore_hand</Item>
+        <Item>no_gore_head</Item>
+      </tags>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>META_OUTFIT_COOL_WEATHER</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>SLOD_FEMALE_JACKET</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="0.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_boot_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_BOOT_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_BOOT_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_BOOT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_ABIGAILROBERTS_FS1_COAT_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_COAT_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_COAT_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_COAT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_eye_cap_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_eyebrows_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_EYEBROWS_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_EYEBROWS_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_EYEBROWS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_eyes_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_EYES_000_C0_000_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_hair_000</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="8"/>
+          <tint1 value="250"/>
+          <tint2 value="135"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_head_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_nude_upper_006</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_NUDE_UPPER_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_NUDE_UPPER_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_NUDE_UPPER_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_shirt_003</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_SHIRT_002_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_SHIRT_002_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_SHIRT_002_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_skirt_003</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_SKIRT_003_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_SKIRT_003_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_SKIRT_003_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_teeth_000</drawable>
+          <albedo>TEETH_STORY_0000_C0_000_AB</albedo>
+          <normal>TEETH_STORY_0000_C0_000_NM</normal>
+          <material>teeth_story_0000_c0_000_m</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="16009"/>
+          <value value="-0.10000000"/>
+        </Item>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.87000000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.40000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags>
+        <Item>0x92C43393</Item>
+        <Item>no_gore_hand</Item>
+        <Item>no_gore_head</Item>
+      </tags>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_outfit_cool_weather_alt_001</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>SLOD_FEMALE_JACKET</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_boot_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_BOOT_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_BOOT_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_BOOT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_ABIGAILROBERTS_FS1_COAT_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_COAT_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_COAT_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_COAT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_eye_cap_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_eyebrows_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_EYEBROWS_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_EYEBROWS_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_EYEBROWS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_eyes_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_EYES_000_C0_000_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_hair_004</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="8"/>
+          <tint1 value="250"/>
+          <tint2 value="135"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_head_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_nude_upper_006</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_NUDE_UPPER_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_NUDE_UPPER_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_NUDE_UPPER_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_shirt_007</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_SHIRT_007_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_SHIRT_007_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_SHIRT_007_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_skirt_005</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_SKIRT_005_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_SKIRT_005_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_SKIRT_005_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_teeth_000</drawable>
+          <albedo>TEETH_STORY_0000_C0_000_AB</albedo>
+          <normal>TEETH_STORY_0000_C0_000_NM</normal>
+          <material>teeth_story_0000_c0_000_m</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="16009"/>
+          <value value="-0.10000000"/>
+        </Item>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.87000000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.40000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags>
+        <Item>0x92C43393</Item>
+        <Item>no_gore_hand</Item>
+        <Item>no_gore_head</Item>
+      </tags>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>META_OUTFIT_DEFAULT</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>SLOD_FEMALE</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="0.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_boot_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_BOOT_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_BOOT_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_BOOT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_eye_cap_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_eyebrows_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_EYEBROWS_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_EYEBROWS_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_EYEBROWS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_eyes_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_EYES_000_C0_000_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_hair_000</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="8"/>
+          <tint1 value="250"/>
+          <tint2 value="135"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_head_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_nude_upper_002</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_NUDE_UPPER_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_NUDE_UPPER_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_NUDE_UPPER_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_shirt_002</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_SHIRT_002_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_SHIRT_002_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_SHIRT_002_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_skirt_003</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_SKIRT_003_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_SKIRT_003_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_SKIRT_003_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_teeth_000</drawable>
+          <albedo>TEETH_STORY_0000_C0_000_AB</albedo>
+          <normal>TEETH_STORY_0000_C0_000_NM</normal>
+          <material>teeth_story_0000_c0_000_m</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="16009"/>
+          <value value="-0.10000000"/>
+        </Item>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.87000000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.40000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags>
+        <Item>0x92C43393</Item>
+        <Item>no_gore_hand</Item>
+        <Item>no_gore_head</Item>
+      </tags>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_outfit_endless_summer</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>SLOD_FEMALE</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="0.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>CS_ABIGAILROBERTS_FS1_BELT_004</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_BELT_004_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_BELT_004_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_BELT_004_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_boot_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_BOOT_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_BOOT_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_BOOT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_eye_cap_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_eyebrows_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_EYEBROWS_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_EYEBROWS_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_EYEBROWS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_eyes_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_EYES_000_C0_000_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_hair_000</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="8"/>
+          <tint1 value="250"/>
+          <tint2 value="135"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_head_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_nude_upper_003</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_NUDE_UPPER_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_NUDE_UPPER_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_NUDE_UPPER_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_shirt_005</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_SHIRT_005_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_SHIRT_005_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_SHIRT_005_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_skirt_003</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_SKIRT_003_C0_001_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_SKIRT_003_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_SKIRT_003_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_teeth_000</drawable>
+          <albedo>TEETH_STORY_0000_C0_000_AB</albedo>
+          <normal>TEETH_STORY_0000_C0_000_NM</normal>
+          <material>teeth_story_0000_c0_000_m</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="16009"/>
+          <value value="-0.10000000"/>
+        </Item>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.87000000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.40000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags>
+        <Item>0x92C43393</Item>
+        <Item>no_gore_hand</Item>
+        <Item>no_gore_head</Item>
+      </tags>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_outfit_endless_summer_alt</name>
+      <ethnicity/>
+      <slodDwd>SLOD_FEMALE_JACKET</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="0.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_apron_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_APRON_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_APRON_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_APRON_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_boot_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_BOOT_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_BOOT_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_BOOT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_eye_cap_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_eyebrows_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_EYEBROWS_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_EYEBROWS_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_EYEBROWS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_eyes_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_EYES_000_C0_000_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_hair_000</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="8"/>
+          <tint1 value="250"/>
+          <tint2 value="135"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_head_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_nude_upper_003</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_NUDE_UPPER_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_NUDE_UPPER_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_NUDE_UPPER_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_shawl_005</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_SHAWL_005_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_SHAWL_005_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_SHAWL_005_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_shirt_005</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_SHIRT_005_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_SHIRT_005_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_SHIRT_005_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_skirt_003</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_SKIRT_003_C0_001_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_SKIRT_003_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_SKIRT_003_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_teeth_000</drawable>
+          <albedo>TEETH_STORY_0000_C0_000_AB</albedo>
+          <normal>TEETH_STORY_0000_C0_000_NM</normal>
+          <material>teeth_story_0000_c0_000_m</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions/>
+      <subOutfits/>
+      <variations/>
+      <tags>
+        <Item>0x92C43393</Item>
+        <Item>no_gore_hand</Item>
+        <Item>no_gore_head</Item>
+      </tags>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_outfit_es_marston5</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>SLOD_FEMALE</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_belt_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_BELT_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_BELT_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_BELT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_boot_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_BOOT_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_BOOT_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_BOOT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_eye_cap_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_eyebrows_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_EYEBROWS_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_EYEBROWS_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_EYEBROWS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_eyes_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_EYES_000_C0_000_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_hair_002</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="8"/>
+          <tint1 value="250"/>
+          <tint2 value="135"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_head_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_shawl_004</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_SHAWL_004_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_SHAWL_004_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_SHAWL_004_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_shirt_001</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_SHIRT_001_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_SHIRT_001_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_SHIRT_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_skirt_005</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_SKIRT_005_C0_002_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_SKIRT_005_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_SKIRT_005_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_teeth_000</drawable>
+          <albedo>TEETH_STORY_0000_C0_000_AB</albedo>
+          <normal>TEETH_STORY_0000_C0_000_NM</normal>
+          <material>teeth_story_0000_c0_000_m</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_nude_upper_006</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_NUDE_UPPER_000_C0_000_AB</albedo>
+          <normal>HAND_FR1_000_C0_000_NM</normal>
+          <material>HAND_FR1_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="38169"/>
+          <value value="-1.00000000"/>
+        </Item>
+        <Item>
+          <id value="16009"/>
+          <value value="-0.30000000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.10000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags>
+        <Item>0x92C43393</Item>
+        <Item>no_gore_hand</Item>
+        <Item>no_gore_head</Item>
+      </tags>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_outfit_heist</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>SLOD_FEMALE_SKIRTBIG_HAT</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="0.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_boot_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_BOOT_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_BOOT_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_BOOT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_eye_cap_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_eyebrows_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_EYEBROWS_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_EYEBROWS_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_EYEBROWS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_eyes_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_EYES_000_C0_000_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_gloves_001</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_GLOVES_001_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_GLOVES_001_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_GLOVES_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_hair_002</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="8"/>
+          <tint1 value="250"/>
+          <tint2 value="135"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_hat_001</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_HAT_001_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_HAT_001_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_HAT_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_head_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_lace_002</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_LACE_002_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_LACE_002_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_LACE_002_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_shirt_006</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_SHIRT_006_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_SHIRT_006_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_SHIRT_006_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_skirt_004</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_SKIRT_004_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_SKIRT_004_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_SKIRT_004_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_teeth_000</drawable>
+          <albedo>TEETH_STORY_0000_C0_000_AB</albedo>
+          <normal>TEETH_STORY_0000_C0_000_NM</normal>
+          <material>teeth_story_0000_c0_000_m</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="16009"/>
+          <value value="-0.51000000"/>
+        </Item>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.97600000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.40000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags>
+        <Item>0x92C43393</Item>
+        <Item>no_gore_hand</Item>
+        <Item>no_gore_head</Item>
+      </tags>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_outfit_sleeping</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>SLOD_FEMALE_PANTS</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_eye_cap_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_eyebrows_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_EYEBROWS_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_EYEBROWS_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_EYEBROWS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_eyes_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_EYES_000_C0_000_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_hair_003</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="8"/>
+          <tint1 value="250"/>
+          <tint2 value="135"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_head_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_nightgown_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_NIGHTGOWN_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_NIGHTGOWN_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_NIGHTGOWN_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_nude_lower_001</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_NUDE_LOWER_001_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_NUDE_LOWER_001_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_NUDE_LOWER_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_nude_upper_004</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_NUDE_UPPER_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_NUDE_UPPER_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_NUDE_UPPER_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_teeth_000</drawable>
+          <albedo>TEETH_STORY_0000_C0_000_AB</albedo>
+          <normal>TEETH_STORY_0000_C0_000_NM</normal>
+          <material>teeth_story_0000_c0_000_m</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="16009"/>
+          <value value="-0.10000000"/>
+        </Item>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.87000000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.40000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags>
+        <Item>0x92C43393</Item>
+        <Item>no_gore_hand</Item>
+        <Item>no_gore_head</Item>
+      </tags>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>META_OUTFIT_WARM_WEATHER</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>SLOD_FEMALE</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="0.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_boot_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_BOOT_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_BOOT_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_BOOT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_eye_cap_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_eyebrows_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_EYEBROWS_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_EYEBROWS_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_EYEBROWS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_eyes_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_EYES_000_C0_000_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_hair_000</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="8"/>
+          <tint1 value="250"/>
+          <tint2 value="135"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_head_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_nude_upper_002</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_NUDE_UPPER_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_NUDE_UPPER_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_NUDE_UPPER_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_shirt_002</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_SHIRT_002_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_SHIRT_002_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_SHIRT_002_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_skirt_003</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_SKIRT_003_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_SKIRT_003_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_SKIRT_003_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_teeth_000</drawable>
+          <albedo>TEETH_STORY_0000_C0_000_AB</albedo>
+          <normal>TEETH_STORY_0000_C0_000_NM</normal>
+          <material>teeth_story_0000_c0_000_m</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="16009"/>
+          <value value="-0.10000000"/>
+        </Item>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.87000000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.40000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags>
+        <Item>0x92C43393</Item>
+        <Item>no_gore_hand</Item>
+        <Item>no_gore_head</Item>
+      </tags>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_outfit_warm_weather_alt_001</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>SLOD_FEMALE</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_boot_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_BOOT_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_BOOT_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_BOOT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_eye_cap_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_eyebrows_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_EYEBROWS_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_EYEBROWS_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_EYEBROWS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_eyes_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_EYES_000_C0_000_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_hair_005</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="8"/>
+          <tint1 value="250"/>
+          <tint2 value="135"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_head_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_shirt_008</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_SHIRT_008_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_SHIRT_008_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_SHIRT_008_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_skirt_005</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_SKIRT_005_C0_001_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_SKIRT_005_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_SKIRT_005_C0_001_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_teeth_000</drawable>
+          <albedo>TEETH_STORY_0000_C0_000_AB</albedo>
+          <normal>TEETH_STORY_0000_C0_000_NM</normal>
+          <material>teeth_story_0000_c0_000_m</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_nude_upper_006</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_NUDE_UPPER_000_C0_000_AB</albedo>
+          <normal>HAND_FR1_000_C0_000_NM</normal>
+          <material>HAND_FR1_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="16009"/>
+          <value value="-0.10000000"/>
+        </Item>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.87000000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.40000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags>
+        <Item>0x92C43393</Item>
+        <Item>no_gore_hand</Item>
+        <Item>no_gore_head</Item>
+      </tags>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_outfit_wedding</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>SLOD_FEMALE</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>CS_ABIGAILROBERTS_FS1_BELT_005</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_BELT_005_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_BELT_005_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_BELT_005_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_boot_001</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_BOOT_001_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_BOOT_001_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_BOOT_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_broach_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_BROACH_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_BROACH_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_BROACH_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_earrings_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_EARRINGS_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_EARRINGS_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_EARRINGS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_eye_cap_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_eyebrows_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_EYEBROWS_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_EYEBROWS_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_EYEBROWS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_eyes_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_EYES_000_C0_000_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_hair_000</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="8"/>
+          <tint1 value="250"/>
+          <tint2 value="135"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_head_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_HEAD_000_C0_001_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_lace_003</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_LACE_003_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_LACE_003_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_LACE_003_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_nude_upper_005</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_NUDE_UPPER_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_NUDE_UPPER_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_NUDE_UPPER_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_ABIGAILROBERTS_FS1_SHIRT_009</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_SHIRT_009_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_SHIRT_009_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_SHIRT_009_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_skirt_006</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_SKIRT_006_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_SKIRT_006_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_SKIRT_006_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_abigailroberts_fs1_teeth_000</drawable>
+          <albedo>TEETH_STORY_0000_C0_000_AB</albedo>
+          <normal>TEETH_STORY_0000_C0_000_NM</normal>
+          <material>teeth_story_0000_c0_000_m</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_ABIGAILROBERTS_FS1_VEIL_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_VEIL_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_VEIL_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_VEIL_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="16009"/>
+          <value value="-0.10000000"/>
+        </Item>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.87000000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.40000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags>
+        <Item>0x92C43393</Item>
+        <Item>no_gore_hand</Item>
+        <Item>no_gore_head</Item>
+      </tags>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_wearable_marston5_hat</name>
+      <ethnicity/>
+      <slodDwd>SLOD_FEMALE_SKIRT_HAT</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="0.00000000"/>
+      <cutsceneScale value="1.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="false"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>CS_ABIGAILROBERTS_FS1_HAT_002</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_HAT_002_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_HAT_002_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_HAT_002_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions/>
+      <subOutfits/>
+      <variations/>
+      <tags/>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_wearable_shawl</name>
+      <ethnicity/>
+      <slodDwd/>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="0.00000000"/>
+      <cutsceneScale value="1.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="false"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>CS_ABIGAILROBERTS_FS1_SHAWL_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_SHAWL_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_SHAWL_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_SHAWL_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions/>
+      <subOutfits/>
+      <variations/>
+      <tags/>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_wearable_wedding_ring</name>
+      <ethnicity/>
+      <slodDwd/>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="false"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>CS_ABIGAILROBERTS_FS1_RING_000</drawable>
+          <albedo>CS_ABIGAILROBERTS_FS1_RING_000_C0_000_AB</albedo>
+          <normal>CS_ABIGAILROBERTS_FS1_RING_000_C0_000_NM</normal>
+          <material>CS_ABIGAILROBERTS_FS1_RING_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions/>
+      <subOutfits/>
+      <variations/>
+      <tags>
+        <Item>0x92C43393</Item>
+        <Item>no_gore_hand</Item>
+        <Item>no_gore_head</Item>
+      </tags>
+      <shopItems/>
+    </Item>
+  </outfits>
+  <voiceGroup/>
+  <pulverizeVfx/>
+  <goreType>NONE</goreType>
+  <type>MPT_FEMALE</type>
+  <version value="64"/>
+  <allowRandomExpressions value="false"/>
+</UNK_MEMBER_0x04BD672F>

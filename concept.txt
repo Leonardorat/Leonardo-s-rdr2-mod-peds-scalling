@@ -1,0 +1,8 @@
+abigail - default
+bill- 1.045
+charles - 1.05
+dutch - 1.03
+karen- 1.05
+marybeth - 0.095
+molly - 0.096
+adler - 0.097

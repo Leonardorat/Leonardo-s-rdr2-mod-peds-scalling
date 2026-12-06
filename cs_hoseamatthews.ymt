@@ -1,0 +1,2067 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<UNK_MEMBER_0x04BD672F>
+  <outfits>
+    <Item>
+      <name>META_OUTFIT_COLD_WEATHER</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>SLOD_MALE_COAT_HAT</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_SKEL_ROOT</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_boot_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_BOOT_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_BOOT_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_BOOT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_HOSEAMATTHEWS_MS1_COAT_001</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_COAT_001_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_COAT_001_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_COAT_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_eye_cap_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_eyes_000</drawable>
+          <albedo>EYES_GEN_0000_C0_999_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette>METAPED_TINT_EYE</palette>
+          <tint0 value="0"/>
+          <tint1 value="44"/>
+          <tint2 value="47"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_gloves_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_GLOVES_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_GLOVES_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_GLOVES_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_hair_000</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="69"/>
+          <tint1 value="12"/>
+          <tint2 value="2"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_hat_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_HAT_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_HAT_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_HAT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_head_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_holster_belt_001</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_HOLSTER_BELT_001_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_HOLSTER_BELT_001_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_HOLSTER_BELT_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_holster_cup_001</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_HOLSTER_CUP_001_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_HOLSTER_CUP_001_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_HOLSTER_CUP_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_nude_upper_001</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_NUDE_UPPER_001_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_NUDE_UPPER_001_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_NUDE_UPPER_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_pants_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_PANTS_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_PANTS_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_PANTS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_scarf_001</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_SCARF_001_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_SCARF_001_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_SCARF_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_HOSEAMATTHEWS_MS1_SHIRT_001</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_SHIRT_001_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_SHIRT_001_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_SHIRT_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_teeth_000</drawable>
+          <albedo>TEETH_GEN_0000_C0_000_AB</albedo>
+          <normal>TEETH_GEN_0000_C0_000_NM</normal>
+          <material>TEETH_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="52553"/>
+          <value value="0.00300000"/>
+        </Item>
+        <Item>
+          <id value="3437"/>
+          <value value="-0.01200000"/>
+        </Item>
+        <Item>
+          <id value="16009"/>
+          <value value="0.10000000"/>
+        </Item>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.88100200"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="0.10000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags>
+        <Item>no_gore_hand</Item>
+        <Item>no_gore_head</Item>
+      </tags>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>META_OUTFIT_COOL_WEATHER</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>SLOD_MALE_COAT_HAT</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_SKEL_ROOT</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_boot_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_BOOT_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_BOOT_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_BOOT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_chain_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_CHAIN_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_CHAIN_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_CHAIN_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_HOSEAMATTHEWS_MS1_COAT_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_COAT_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_COAT_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_COAT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_eye_cap_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_eyes_000</drawable>
+          <albedo>EYES_GEN_0000_C0_999_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette>METAPED_TINT_EYE</palette>
+          <tint0 value="1"/>
+          <tint1 value="44"/>
+          <tint2 value="47"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_hair_000</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="69"/>
+          <tint1 value="12"/>
+          <tint2 value="2"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_hat_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_HAT_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_HAT_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_HAT_000_C0_000_M</material>
+          <palette>METAPED_TINT_HAT</palette>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_head_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_holster_belt_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_HOLSTER_BELT_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_HOLSTER_BELT_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_HOLSTER_BELT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_nude_upper_005</drawable>
+          <albedo>HAND_MR1_000_C0_002_AB</albedo>
+          <normal>HAND_MR1_000_C0_000_NM</normal>
+          <material>HAND_MR1_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_pants_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_PANTS_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_PANTS_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_PANTS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_HOSEAMATTHEWS_MS1_SCARF_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_SCARF_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_SCARF_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_SCARF_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_HOSEAMATTHEWS_MS1_SHIRT_001</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_SHIRT_001_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_SHIRT_001_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_SHIRT_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_spurs_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_SPURS_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_SPURS_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_SPURS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_teeth_000</drawable>
+          <albedo>TEETH_GEN_0000_C0_000_AB</albedo>
+          <normal>TEETH_GEN_0000_C0_000_NM</normal>
+          <material>TEETH_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_tie_001</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_TIE_001_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_TIE_001_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_TIE_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_vest_001</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_VEST_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_VEST_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_VEST_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="16009"/>
+          <value value="0.19400100"/>
+        </Item>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.85000000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="0.20000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags>
+        <Item>no_gore_hand</Item>
+        <Item>no_gore_head</Item>
+      </tags>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_outfit_cool_weather_alt_001</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>SLOD_MALE_COAT</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_boot_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_BOOT_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_BOOT_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_BOOT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_chain_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_CHAIN_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_CHAIN_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_CHAIN_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_HOSEAMATTHEWS_MS1_COAT_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_COAT_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_COAT_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_COAT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_eye_cap_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_eyes_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_EYES_000_C0_000_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_hair_000</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="69"/>
+          <tint1 value="12"/>
+          <tint2 value="2"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_head_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_holster_belt_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_HOLSTER_BELT_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_HOLSTER_BELT_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_HOLSTER_BELT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_nude_upper_005</drawable>
+          <albedo>HAND_MR1_000_C0_002_AB</albedo>
+          <normal>HAND_MR1_000_C0_000_NM</normal>
+          <material>HAND_MR1_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_pants_004</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_PANTS_004_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_PANTS_004_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_PANTS_004_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_shirt_010</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_SHIRT_010_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_SHIRT_010_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_SHIRT_010_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_spurs_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_SPURS_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_SPURS_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_SPURS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_suspenders_000_alt</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_SUSPENDERS_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_SUSPENDERS_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_SUSPENDERS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_teeth_000</drawable>
+          <albedo>TEETH_GEN_0000_C0_000_AB</albedo>
+          <normal>TEETH_GEN_0000_C0_000_NM</normal>
+          <material>TEETH_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_vest_006</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_VEST_006_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_VEST_006_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_VEST_006_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.87000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags>
+        <Item>no_gore_hand</Item>
+        <Item>no_gore_head</Item>
+      </tags>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_outfit_fishing</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>SLOD_MALE_HAT</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_hat_002</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_HAT_002_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_HAT_002_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_HAT_002_C0_000_M</material>
+          <palette>METAPED_TINT_HAT</palette>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_vest_005</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_VEST_005_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_VEST_005_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_VEST_005_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_neckerchief_001</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_NECKERCHIEF_001_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_NECKERCHIEF_001_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_NECKERCHIEF_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_pants_004</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_PANTS_004_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_PANTS_004_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_PANTS_004_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_shirt_009</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_SHIRT_009_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_SHIRT_009_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_SHIRT_009_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_boot_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_BOOT_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_BOOT_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_BOOT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_holster_belt_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_HOLSTER_BELT_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_HOLSTER_BELT_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_HOLSTER_BELT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_spurs_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_SPURS_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_SPURS_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_SPURS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_suspenders_000_alt</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_SUSPENDERS_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_SUSPENDERS_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_SUSPENDERS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_hair_000</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="69"/>
+          <tint1 value="12"/>
+          <tint2 value="2"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_head_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_nude_upper_000</drawable>
+          <albedo>HAND_MR1_000_C0_002_AB</albedo>
+          <normal>HAND_MR1_000_C0_000_NM</normal>
+          <material>HAND_MR1_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_teeth_000</drawable>
+          <albedo>TEETH_GEN_0000_C0_000_AB</albedo>
+          <normal>TEETH_GEN_0000_C0_000_NM</normal>
+          <material>TEETH_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_eyes_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_EYES_000_C0_000_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_eye_cap_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="3437"/>
+          <value value="-0.10000000"/>
+        </Item>
+        <Item>
+          <id value="9584"/>
+          <value value="0.20000000"/>
+        </Item>
+        <Item>
+          <id value="16009"/>
+          <value value="0.10000000"/>
+        </Item>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.90000000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.40300000"/>
+        </Item>
+        <Item>
+          <id value="9584"/>
+          <value value="0.20000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags/>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_outfit_gala</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>SLOD_MALE_COAT</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_SKEL_ROOT</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_boot_001</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_BOOT_001_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_BOOT_001_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_BOOT_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_boutonniere_001</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_BOUTONNIERE_001_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_BOUTONNIERE_001_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_BOUTONNIERE_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_HOSEAMATTHEWS_MS1_COAT_003</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_COAT_003_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_COAT_003_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_COAT_003_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_eye_cap_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_eyes_000</drawable>
+          <albedo>EYES_GEN_0000_C0_999_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette>METAPED_TINT_EYE</palette>
+          <tint0 value="0"/>
+          <tint1 value="44"/>
+          <tint2 value="47"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_hair_000</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="69"/>
+          <tint1 value="12"/>
+          <tint2 value="2"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_head_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_nude_upper_005</drawable>
+          <albedo>HAND_MR1_000_C0_002_AB</albedo>
+          <normal>HAND_MR1_000_C0_000_NM</normal>
+          <material>HAND_MR1_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_pants_001</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_PANTS_001_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_PANTS_001_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_PANTS_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_shirt_004</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_SHIRT_004_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_SHIRT_004_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_SHIRT_004_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_teeth_000</drawable>
+          <albedo>TEETH_GEN_0000_C0_000_AB</albedo>
+          <normal>TEETH_GEN_0000_C0_000_NM</normal>
+          <material>TEETH_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_tie_003</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_TIE_003_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_TIE_003_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_TIE_003_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_vest_002</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_VEST_002_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_VEST_002_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_VEST_002_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.87000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags>
+        <Item>no_gore_hand</Item>
+        <Item>no_gore_head</Item>
+      </tags>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_outfit_heist</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>SLOD_MALE_MIDCOAT</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_SKEL_ROOT</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>CS_HOSEAMATTHEWS_MS1_COAT_005</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_COAT_005_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_COAT_005_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_COAT_005_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_vest_004</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_VEST_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_VEST_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_VEST_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_pants_002</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_PANTS_002_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_PANTS_002_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_PANTS_002_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_shirt_006</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_SHIRT_006_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_SHIRT_006_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_SHIRT_006_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_boot_001</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_BOOT_001_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_BOOT_001_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_BOOT_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_holster_belt_002</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_HOLSTER_BELT_002_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_HOLSTER_BELT_002_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_HOLSTER_BELT_002_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_tie_003</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_TIE_003_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_TIE_003_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_TIE_003_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_hair_000</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="69"/>
+          <tint1 value="12"/>
+          <tint2 value="2"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_head_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_nude_upper_005</drawable>
+          <albedo>HAND_MR1_000_C0_002_AB</albedo>
+          <normal>HAND_MR1_000_C0_000_NM</normal>
+          <material>HAND_MR1_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_teeth_000</drawable>
+          <albedo>TEETH_GEN_0000_C0_000_AB</albedo>
+          <normal>TEETH_GEN_0000_C0_000_NM</normal>
+          <material>TEETH_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_eyes_000</drawable>
+          <albedo>EYES_GEN_0000_C0_999_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette>METAPED_TINT_EYE</palette>
+          <tint0 value="0"/>
+          <tint1 value="44"/>
+          <tint2 value="47"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_eye_cap_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.87000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags>
+        <Item>no_gore_hand</Item>
+        <Item>no_gore_head</Item>
+      </tags>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_outfit_sleeping</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd/>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_boot_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_BOOT_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_BOOT_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_BOOT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_eye_cap_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_eyes_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_EYES_000_C0_000_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="44"/>
+          <tint2 value="47"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_hair_000</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="69"/>
+          <tint1 value="12"/>
+          <tint2 value="2"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_head_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_nude_upper_002</drawable>
+          <albedo>HAND_MR1_000_C0_002_AB</albedo>
+          <normal>HAND_MR1_000_C0_000_NM</normal>
+          <material>HAND_MR1_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_pants_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_PANTS_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_PANTS_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_PANTS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_spurs_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_SPURS_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_SPURS_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_SPURS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_suspenders_001</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_SUSPENDERS_001_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_SUSPENDERS_001_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_SUSPENDERS_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_teeth_000</drawable>
+          <albedo>TEETH_STORY_0000_C0_000_AB</albedo>
+          <normal>TEETH_STORY_0000_C0_000_NM</normal>
+          <material>teeth_story_0000_c0_000_m</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_unionsuit_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_UNIONSUIT_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_UNIONSUIT_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_UNIONSUIT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="3437"/>
+          <value value="0.10000000"/>
+        </Item>
+        <Item>
+          <id value="9584"/>
+          <value value="-0.01500000"/>
+        </Item>
+        <Item>
+          <id value="16009"/>
+          <value value="0.11500000"/>
+        </Item>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.87000000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.40000000"/>
+        </Item>
+        <Item>
+          <id value="9584"/>
+          <value value="-0.01500000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags/>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>META_OUTFIT_WARM_WEATHER</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd/>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_SKEL_ROOT</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_boot_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_BOOT_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_BOOT_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_BOOT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_chain_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_CHAIN_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_CHAIN_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_CHAIN_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_eye_cap_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_eyes_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_EYES_000_C0_000_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="44"/>
+          <tint2 value="47"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_hair_000</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="69"/>
+          <tint1 value="12"/>
+          <tint2 value="2"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_head_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_holster_belt_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_HOLSTER_BELT_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_HOLSTER_BELT_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_HOLSTER_BELT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_holster_cup_002</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_HOLSTER_CUP_002_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_HOLSTER_CUP_002_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_HOLSTER_CUP_002_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_neckerchief_001</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_NECKERCHIEF_001_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_NECKERCHIEF_001_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_NECKERCHIEF_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_nude_upper_000</drawable>
+          <albedo>HAND_MR1_000_C0_002_AB</albedo>
+          <normal>HAND_MR1_000_C0_000_NM</normal>
+          <material>HAND_MR1_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_pants_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_PANTS_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_PANTS_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_PANTS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_shirt_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_SHIRT_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_SHIRT_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_SHIRT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_teeth_000</drawable>
+          <albedo>TEETH_STORY_0000_C0_000_AB</albedo>
+          <normal>TEETH_STORY_0000_C0_000_NM</normal>
+          <material>teeth_story_0000_c0_000_m</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_vest_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_VEST_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_VEST_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_VEST_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="52553"/>
+          <value value="0.00200000"/>
+        </Item>
+        <Item>
+          <id value="3437"/>
+          <value value="0.10000000"/>
+        </Item>
+        <Item>
+          <id value="9584"/>
+          <value value="0.11700000"/>
+        </Item>
+        <Item>
+          <id value="16009"/>
+          <value value="0.13000000"/>
+        </Item>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.89000000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.40000000"/>
+        </Item>
+        <Item>
+          <id value="9584"/>
+          <value value="0.11700000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags/>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_outfit_warm_weather_alt_001</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>SLOD_MALE_HAT</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_hat_002</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_HAT_002_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_HAT_002_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_HAT_002_C0_000_M</material>
+          <palette>METAPED_TINT_HAT</palette>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_vest_005</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_VEST_005_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_VEST_005_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_VEST_005_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_neckerchief_001</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_NECKERCHIEF_001_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_NECKERCHIEF_001_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_NECKERCHIEF_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_pants_004</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_PANTS_004_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_PANTS_004_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_PANTS_004_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_shirt_009</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_SHIRT_009_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_SHIRT_009_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_SHIRT_009_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_boot_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_BOOT_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_BOOT_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_BOOT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_holster_belt_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_HOLSTER_BELT_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_HOLSTER_BELT_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_HOLSTER_BELT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_spurs_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_SPURS_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_SPURS_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_SPURS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_suspenders_000_alt</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_SUSPENDERS_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_SUSPENDERS_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_SUSPENDERS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_holster_cup_002</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_HOLSTER_CUP_002_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_HOLSTER_CUP_002_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_HOLSTER_CUP_002_C0_000_M</material>
+          <palette>METAPED_TINT_GENERIC</palette>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_hair_000</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="69"/>
+          <tint1 value="12"/>
+          <tint2 value="2"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_head_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_nude_upper_000</drawable>
+          <albedo>HAND_MR1_000_C0_002_AB</albedo>
+          <normal>HAND_MR1_000_C0_000_NM</normal>
+          <material>HAND_MR1_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_teeth_000</drawable>
+          <albedo>TEETH_GEN_0000_C0_000_AB</albedo>
+          <normal>TEETH_GEN_0000_C0_000_NM</normal>
+          <material>TEETH_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_eyes_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_EYES_000_C0_000_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_hoseamatthews_ms1_eye_cap_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="3437"/>
+          <value value="-0.10000000"/>
+        </Item>
+        <Item>
+          <id value="9584"/>
+          <value value="0.20000000"/>
+        </Item>
+        <Item>
+          <id value="16009"/>
+          <value value="0.10000000"/>
+        </Item>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.90000000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.40300000"/>
+        </Item>
+        <Item>
+          <id value="9584"/>
+          <value value="0.20000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags/>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_wearable_blanket</name>
+      <ethnicity/>
+      <slodDwd/>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_SKEL_ROOT</removeLimbBone>
+      <fullOutfit value="false"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>CS_HOSEAMATTHEWS_MS1_BLANKET_001</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_BLANKET_001_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_BLANKET_001_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_BLANKET_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="16009"/>
+          <value value="-0.06000000"/>
+        </Item>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.69000000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.40000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags>
+        <Item>no_gore_hand</Item>
+        <Item>no_gore_head</Item>
+      </tags>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_wearable_fishing</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd/>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="false"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>CS_HOSEAMATTHEWS_MS1_FISHBAG_000</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_FISHBAG_000_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_FISHBAG_000_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_FISHBAG_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="16009"/>
+          <value value="-0.06000000"/>
+        </Item>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.69000000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.40000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags>
+        <Item>no_gore_hand</Item>
+        <Item>no_gore_head</Item>
+      </tags>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_wearable_mask_robbery_up</name>
+      <ethnicity/>
+      <slodDwd/>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_SKEL_ROOT</removeLimbBone>
+      <fullOutfit value="false"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>CS_HOSEAMATTHEWS_MS1_MASK_002</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_MASK_002_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_MASK_002_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_MASK_002_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="16009"/>
+          <value value="-0.06000000"/>
+        </Item>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.69000000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.40000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags>
+        <Item>no_gore_hand</Item>
+        <Item>no_gore_head</Item>
+      </tags>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_wearable_personality_up</name>
+      <ethnicity/>
+      <slodDwd/>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_SKEL_ROOT</removeLimbBone>
+      <fullOutfit value="false"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>CS_HOSEAMATTHEWS_MS1_MASK_001</drawable>
+          <albedo>CS_HOSEAMATTHEWS_MS1_MASK_001_C0_000_AB</albedo>
+          <normal>CS_HOSEAMATTHEWS_MS1_MASK_001_C0_000_NM</normal>
+          <material>CS_HOSEAMATTHEWS_MS1_MASK_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="16009"/>
+          <value value="-0.06000000"/>
+        </Item>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.69000000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.40000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags/>
+      <shopItems/>
+    </Item>
+  </outfits>
+  <voiceGroup/>
+  <pulverizeVfx/>
+  <goreType>NONE</goreType>
+  <type>MPT_MALE</type>
+  <version value="148"/>
+  <allowRandomExpressions value="false"/>
+</UNK_MEMBER_0x04BD672F>

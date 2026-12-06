@@ -1,0 +1,1217 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<UNK_MEMBER_0x04BD672F>
+  <outfits>
+    <Item>
+      <name>META_OUTFIT_COLD_WEATHER</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>SLOD_FEMALE_JACKET</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_coat_001</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_COAT_001_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_COAT_001_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_COAT_001_C0_000_M</material>
+          <palette>METAPED_TINT_GENERIC</palette>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_hood_000</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_HOOD_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_HOOD_000_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_HOOD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_scarf_000</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_SCARF_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_SCARF_000_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_SCARF_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_skirt_003</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_SKIRT_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_SKIRT_000_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_SKIRT_000_C0_000_M</material>
+          <palette>METAPED_TINT_GENERIC</palette>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_boot_000</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_BOOT_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_BOOT_000_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_BOOT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_glov_001</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_GLOV_001_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_GLOV_001_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_GLOV_001_C0_000_M</material>
+          <palette>METAPED_TINT_GENERIC</palette>
+          <tint0 value="0"/>
+          <tint1 value="30"/>
+          <tint2 value="36"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_eye_cap_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_hair_001</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="89"/>
+          <tint1 value="99"/>
+          <tint2 value="23"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_eyebrows_000</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_EYEBROWS_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_EYEBROWS_000_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_EYEBROWS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_head_000</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_teeth_000</drawable>
+          <albedo>TEETH_GEN_0000_C0_000_AB</albedo>
+          <normal>TEETH_GEN_0000_C0_000_NM</normal>
+          <material>TEETH_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_eyes_000</drawable>
+          <albedo>EYES_GEN_0000_C0_999_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette>METAPED_TINT_EYE</palette>
+          <tint0 value="0"/>
+          <tint1 value="30"/>
+          <tint2 value="36"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="16009"/>
+          <value value="-0.10000000"/>
+        </Item>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.87000000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.40000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags/>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>META_OUTFIT_COOL_WEATHER</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>SLOD_FEMALE</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_skirt_000</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_SKIRT_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_SKIRT_000_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_SKIRT_000_C0_000_M</material>
+          <palette>METAPED_TINT_GENERIC</palette>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_boot_000</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_BOOT_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_BOOT_000_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_BOOT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_necklace_000</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_NECKLACE_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_NECKLACE_000_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_NECKLACE_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_eye_cap_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_coat_000</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_COAT_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_COAT_000_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_COAT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_shawl_000</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_SHAWL_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_SHAWL_000_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_SHAWL_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_hair_000</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="89"/>
+          <tint1 value="99"/>
+          <tint2 value="23"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_eyebrows_000</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_EYEBROWS_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_EYEBROWS_000_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_EYEBROWS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_head_000</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_teeth_000</drawable>
+          <albedo>TEETH_GEN_0000_C0_000_AB</albedo>
+          <normal>TEETH_GEN_0000_C0_000_NM</normal>
+          <material>TEETH_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_nude_upper_000</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_NUDE_UPPER_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_NUDE_UPPER_000_C0_000_NM</normal>
+          <material>HAND_FR1_000_C0_000_M</material>
+          <palette>METAPED_TINT_ANIMAL</palette>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_eyes_000</drawable>
+          <albedo>EYES_GEN_0000_C0_999_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette>METAPED_TINT_EYE</palette>
+          <tint0 value="0"/>
+          <tint1 value="30"/>
+          <tint2 value="36"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="16009"/>
+          <value value="-0.10000000"/>
+        </Item>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.87000000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.40000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags/>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_outfit_cool_weather_alt_001</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>SLOD_FEMALE</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_shirt_002</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_SHIRT_002_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_SHIRT_002_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_SHIRT_002_C0_000_M</material>
+          <palette>METAPED_TINT_GENERIC</palette>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_skirt_005</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_SKIRT_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_SKIRT_000_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_SKIRT_000_C0_000_M</material>
+          <palette>METAPED_TINT_GENERIC</palette>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_boot_000</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_BOOT_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_BOOT_000_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_BOOT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_eye_cap_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_shawl_003</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_SHAWL_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_SHAWL_000_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_SHAWL_000_C0_000_M</material>
+          <palette>METAPED_TINT_GENERIC</palette>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_hair_005</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="89"/>
+          <tint1 value="99"/>
+          <tint2 value="23"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_eyebrows_000</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_EYEBROWS_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_EYEBROWS_000_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_EYEBROWS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_teeth_000</drawable>
+          <albedo>TEETH_GEN_0000_C0_000_AB</albedo>
+          <normal>TEETH_GEN_0000_C0_000_NM</normal>
+          <material>TEETH_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_head_000</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_nude_upper_001</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_NUDE_UPPER_000_C0_000_AB</albedo>
+          <normal>HAND_FR1_000_C0_000_NM</normal>
+          <material>HAND_FR1_000_C0_000_M</material>
+          <palette>METAPED_TINT_GENERIC</palette>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_eyes_000</drawable>
+          <albedo>EYES_GEN_0000_C0_999_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette>METAPED_TINT_EYE</palette>
+          <tint0 value="0"/>
+          <tint1 value="30"/>
+          <tint2 value="36"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="16009"/>
+          <value value="-0.10000000"/>
+        </Item>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.87000000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.40000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags/>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_outfit_gala</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>SLOD_FEMALE_SKIRTBIG</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_uppr_000</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_UPPR_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_UPPR_000_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_UPPR_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_boot_000</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_BOOT_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_BOOT_000_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_BOOT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_glov_000</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_GLOV_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_GLOV_000_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_GLOV_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_necklace_001</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_NECKLACE_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_NECKLACE_000_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_NECKLACE_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_skirt_001</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_SKIRT_001_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_SKIRT_001_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_SKIRT_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_eye_cap_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_hair_002</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="89"/>
+          <tint1 value="99"/>
+          <tint2 value="23"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_eyebrows_000</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_EYEBROWS_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_EYEBROWS_000_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_EYEBROWS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_head_000</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_teeth_000</drawable>
+          <albedo>TEETH_GEN_0000_C0_000_AB</albedo>
+          <normal>TEETH_GEN_0000_C0_000_NM</normal>
+          <material>TEETH_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_nude_upper_002</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_NUDE_UPPER_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_NUDE_UPPER_000_C0_000_NM</normal>
+          <material>HAND_FR1_000_C0_000_M</material>
+          <palette>METAPED_TINT_GENERIC</palette>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_eyes_000</drawable>
+          <albedo>EYES_GEN_0000_C0_999_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette>METAPED_TINT_EYE</palette>
+          <tint0 value="0"/>
+          <tint1 value="30"/>
+          <tint2 value="36"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="16009"/>
+          <value value="-0.10000000"/>
+        </Item>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.87000000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.40000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags/>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_outfit_sleeping</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>SLOD_FEMALE_PANTS</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_chemise_000</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_CHEMISE_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_CHEMISE_000_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_CHEMISE_000_C0_000_M</material>
+          <palette>METAPED_TINT_GENERIC</palette>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_knickers_000</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_KNICKERS_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_KNICKERS_000_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_KNICKERS_000_C0_000_M</material>
+          <palette>METAPED_TINT_GENERIC</palette>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_eye_cap_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_hair_005</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="89"/>
+          <tint1 value="99"/>
+          <tint2 value="23"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_eyebrows_000</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_EYEBROWS_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_EYEBROWS_000_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_EYEBROWS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_teeth_000</drawable>
+          <albedo>TEETH_GEN_0000_C0_000_AB</albedo>
+          <normal>TEETH_GEN_0000_C0_000_NM</normal>
+          <material>TEETH_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_head_000</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_nude_lower_002</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_NUDE_LOWER_001_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_NUDE_LOWER_001_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_NUDE_LOWER_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_nude_upper_005</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_NUDE_UPPER_000_C0_000_AB</albedo>
+          <normal>HAND_FR1_000_C0_000_NM</normal>
+          <material>HAND_FR1_000_C0_000_M</material>
+          <palette>METAPED_TINT_GENERIC</palette>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_eyes_000</drawable>
+          <albedo>EYES_GEN_0000_C0_999_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette>METAPED_TINT_EYE</palette>
+          <tint0 value="0"/>
+          <tint1 value="30"/>
+          <tint2 value="36"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="16009"/>
+          <value value="-0.10000000"/>
+        </Item>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.87000000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.40000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags/>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>META_OUTFIT_WARM_WEATHER</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>SLOD_FEMALE</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_skirt_002</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_SKIRT_002_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_SKIRT_002_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_SKIRT_002_C0_000_M</material>
+          <palette>METAPED_TINT_ANIMAL</palette>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_boot_000</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_BOOT_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_BOOT_000_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_BOOT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_necklace_000</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_NECKLACE_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_NECKLACE_000_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_NECKLACE_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_eye_cap_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_shirt_000</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_SHIRT_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_SHIRT_000_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_SHIRT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_hair_000</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="89"/>
+          <tint1 value="99"/>
+          <tint2 value="23"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_eyebrows_000</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_EYEBROWS_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_EYEBROWS_000_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_EYEBROWS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_head_000</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_teeth_000</drawable>
+          <albedo>TEETH_GEN_0000_C0_000_AB</albedo>
+          <normal>TEETH_GEN_0000_C0_000_NM</normal>
+          <material>TEETH_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_nude_upper_000</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_NUDE_UPPER_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_NUDE_UPPER_000_C0_000_NM</normal>
+          <material>HAND_FR1_000_C0_000_M</material>
+          <palette>METAPED_TINT_GENERIC</palette>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_eyes_000</drawable>
+          <albedo>EYES_GEN_0000_C0_999_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette>METAPED_TINT_EYE</palette>
+          <tint0 value="0"/>
+          <tint1 value="30"/>
+          <tint2 value="36"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="16009"/>
+          <value value="-0.10000000"/>
+        </Item>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.87000000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.40000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags/>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_outfit_warm_weather_alt_001</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>SLOD_FEMALE</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_skirt_004</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_SKIRT_004_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_SKIRT_004_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_SKIRT_004_C0_000_M</material>
+          <palette>METAPED_TINT_GENERIC</palette>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_shirt_003</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_SHIRT_003_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_SHIRT_003_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_SHIRT_003_C0_000_M</material>
+          <palette>METAPED_TINT_GENERIC</palette>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_boot_000</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_BOOT_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_BOOT_000_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_BOOT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_necklace_000</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_NECKLACE_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_NECKLACE_000_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_NECKLACE_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_eye_cap_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MOLLYOSHEA_FS1_SHAWL_002</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_SHAWL_002_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_SHAWL_002_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_SHAWL_002_C0_000_M</material>
+          <palette>METAPED_TINT_GENERIC</palette>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_hair_004</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="89"/>
+          <tint1 value="99"/>
+          <tint2 value="23"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_eyebrows_000</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_EYEBROWS_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_EYEBROWS_000_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_EYEBROWS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_teeth_000</drawable>
+          <albedo>TEETH_GEN_0000_C0_000_AB</albedo>
+          <normal>TEETH_GEN_0000_C0_000_NM</normal>
+          <material>TEETH_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_head_000</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_nude_upper_004</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_NUDE_UPPER_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_NUDE_UPPER_000_C0_000_NM</normal>
+          <material>HAND_FR1_000_C0_000_M</material>
+          <palette>METAPED_TINT_GENERIC</palette>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mollyoshea_fs1_eyes_000</drawable>
+          <albedo>EYES_GEN_0000_C0_999_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette>METAPED_TINT_EYE</palette>
+          <tint0 value="0"/>
+          <tint1 value="30"/>
+          <tint2 value="36"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="16009"/>
+          <value value="-0.10000000"/>
+        </Item>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.87000000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.40000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags/>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_wearable_blanket</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>SLOD_FEMALE</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="false"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>CS_MOLLYOSHEA_FS1_BLANKET_000</drawable>
+          <albedo>CS_MOLLYOSHEA_FS1_BLANKET_000_C0_000_AB</albedo>
+          <normal>CS_MOLLYOSHEA_FS1_BLANKET_000_C0_000_NM</normal>
+          <material>CS_MOLLYOSHEA_FS1_BLANKET_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions/>
+      <subOutfits/>
+      <variations/>
+      <tags/>
+      <shopItems/>
+    </Item>
+  </outfits>
+  <voiceGroup/>
+  <pulverizeVfx/>
+  <goreType>NONE</goreType>
+  <type>MPT_FEMALE</type>
+  <version value="93"/>
+  <allowRandomExpressions value="false"/>
+</UNK_MEMBER_0x04BD672F>

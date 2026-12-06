@@ -1,0 +1,4414 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<UNK_MEMBER_0x04BD672F>
+  <outfits>
+    <Item>
+      <name>META_OUTFIT_COLD_WEATHER</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>SLOD_FEMALE</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="0.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_BELT_001</drawable>
+          <albedo>CS_MRSADLER_FS1_BELT_001_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_BELT_001_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_BELT_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_BOOT_000</drawable>
+          <albedo>CS_MRSADLER_FS1_BOOT_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_BOOT_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_BOOT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_COAT_001</drawable>
+          <albedo>CS_MRSADLER_FS1_COAT_001_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_COAT_001_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_COAT_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYE_CAP_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYEBROWS_000</drawable>
+          <albedo>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYES_000</drawable>
+          <albedo>EYES_GEN_0000_C0_999_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette>METAPED_TINT_EYE</palette>
+          <tint0 value="3"/>
+          <tint1 value="48"/>
+          <tint2 value="42"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_GLOVES_000</drawable>
+          <albedo>CS_SUSANGRIMSHAW_FS1_GLOVES_000_C0_000_AB</albedo>
+          <normal>CS_SUSANGRIMSHAW_FS1_GLOVES_000_C0_000_NM</normal>
+          <material>CS_SUSANGRIMSHAW_FS1_GLOVES_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HAIR_002</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="30"/>
+          <tint1 value="51"/>
+          <tint2 value="75"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HEAD_000</drawable>
+          <albedo>CS_MRSADLER_FS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_NUDE_LOWER_000</drawable>
+          <albedo>FEET_FR1_000_C1_008_AB</albedo>
+          <normal>FEET_FR1_000_C0_000_NM</normal>
+          <material>FEET_FR1_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SHAWL_001</drawable>
+          <albedo>CS_MRSADLER_FS1_SHAWL_001_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SHAWL_001_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_SHAWL_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SHIRT_001</drawable>
+          <albedo>CS_MRSADLER_FS1_SHIRT_001_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SHIRT_001_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_SHIRT_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SKIRT_000</drawable>
+          <albedo>CS_MRSADLER_FS1_SKIRT_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SKIRT_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_SKIRT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_TEETH_000</drawable>
+          <albedo>CS_MRSADLER_FS1_TEETH_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_TEETH_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_TEETH_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.93500000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.56000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags>
+        <Item>no_gore_hand</Item>
+        <Item>no_gore_head</Item>
+      </tags>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>META_OUTFIT_COOL_WEATHER</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>SLOD_FEMALE</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_BELT_001</drawable>
+          <albedo>CS_MRSADLER_FS1_BELT_001_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_BELT_001_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_BELT_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_BOOT_000</drawable>
+          <albedo>CS_MRSADLER_FS1_BOOT_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_BOOT_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_BOOT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_COAT_001</drawable>
+          <albedo>CS_MRSADLER_FS1_COAT_001_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_COAT_001_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_COAT_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYE_CAP_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYEBROWS_000</drawable>
+          <albedo>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYES_000</drawable>
+          <albedo>EYES_GEN_0000_C0_999_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette>METAPED_TINT_EYE</palette>
+          <tint0 value="3"/>
+          <tint1 value="48"/>
+          <tint2 value="42"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HAIR_002</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="30"/>
+          <tint1 value="51"/>
+          <tint2 value="75"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HEAD_000</drawable>
+          <albedo>CS_MRSADLER_FS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_NUDE_LOWER_000</drawable>
+          <albedo>FEET_FR1_000_C1_008_AB</albedo>
+          <normal>FEET_FR1_000_C0_000_NM</normal>
+          <material>FEET_FR1_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_NUDE_UPPER_000</drawable>
+          <albedo>CS_MRSADLER_FS1_NUDE_UPPER_000_C0_000_AB</albedo>
+          <normal>HAND_FR1_000_C0_000_NM</normal>
+          <material>HAND_FR1_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_RING_000</drawable>
+          <albedo>CS_MRSADLER_FS1_RING_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_RING_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_RING_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SHIRT_001</drawable>
+          <albedo>CS_MRSADLER_FS1_SHIRT_001_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SHIRT_001_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_SHIRT_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SKIRT_000</drawable>
+          <albedo>CS_MRSADLER_FS1_SKIRT_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SKIRT_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_SKIRT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_TEETH_000</drawable>
+          <albedo>CS_MRSADLER_FS1_TEETH_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_TEETH_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_TEETH_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.93500000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.56000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags>
+        <Item>no_gore_hand</Item>
+        <Item>no_gore_head</Item>
+      </tags>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_outfit_cool_weather_alt_001</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>SLOD_FEMALE_SKIRT_HAT</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_BELT_004</drawable>
+          <albedo>CS_MRSADLER_FS1_BELT_004_C0_001_AB</albedo>
+          <normal>CS_MRSADLER_FS1_BELT_004_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_BELT_004_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_BOOT_000</drawable>
+          <albedo>CS_MRSADLER_FS1_BOOT_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_BOOT_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_BOOT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYE_CAP_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYEBROWS_000</drawable>
+          <albedo>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYES_000</drawable>
+          <albedo>EYES_GEN_0000_C0_999_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette>METAPED_TINT_EYE</palette>
+          <tint0 value="3"/>
+          <tint1 value="48"/>
+          <tint2 value="42"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HAIR_001</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="30"/>
+          <tint1 value="51"/>
+          <tint2 value="75"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HAT_002</drawable>
+          <albedo>CS_MRSADLER_FS1_HAT_002_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HAT_002_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HAT_002_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HEAD_000</drawable>
+          <albedo>CS_MRSADLER_FS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_NUDE_UPPER_005</drawable>
+          <albedo>CS_MRSADLER_FS1_NUDE_UPPER_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_NUDE_UPPER_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_NUDE_UPPER_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_RING_000</drawable>
+          <albedo>CS_MRSADLER_FS1_RING_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_RING_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_RING_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SHIRT_006</drawable>
+          <albedo>CS_MRSADLER_FS1_SHIRT_006_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SHIRT_006_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_SHIRT_006_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SKIRT_000</drawable>
+          <albedo>CS_MRSADLER_FS1_SKIRT_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SKIRT_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_SKIRT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_TEETH_000</drawable>
+          <albedo>CS_MRSADLER_FS1_TEETH_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_TEETH_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_TEETH_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.87000000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.40000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags>
+        <Item>no_gore_hand</Item>
+        <Item>no_gore_head</Item>
+      </tags>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_outfit_endless_finale3</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>SLOD_FEMALE</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_BELT_004</drawable>
+          <albedo>CS_MRSADLER_FS1_BELT_004_C0_001_AB</albedo>
+          <normal>CS_MRSADLER_FS1_BELT_004_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_BELT_004_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_BOOT_000</drawable>
+          <albedo>CS_MRSADLER_FS1_BOOT_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_BOOT_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_BOOT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYE_CAP_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYEBROWS_000</drawable>
+          <albedo>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYES_000</drawable>
+          <albedo>EYES_GEN_0000_C0_999_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette>METAPED_TINT_EYE</palette>
+          <tint0 value="3"/>
+          <tint1 value="48"/>
+          <tint2 value="42"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HAIR_004</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="30"/>
+          <tint1 value="51"/>
+          <tint2 value="75"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HEAD_000</drawable>
+          <albedo>CS_MRSADLER_FS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_NUDE_UPPER_005</drawable>
+          <albedo>CS_MRSADLER_FS1_NUDE_UPPER_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_NUDE_UPPER_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_NUDE_UPPER_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_RING_000</drawable>
+          <albedo>CS_MRSADLER_FS1_RING_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_RING_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_RING_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SHIRT_006</drawable>
+          <albedo>CS_MRSADLER_FS1_SHIRT_006_C0_001_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SHIRT_006_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_SHIRT_006_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SKIRT_000</drawable>
+          <albedo>CS_MRSADLER_FS1_SKIRT_000_C0_001_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SKIRT_000_C0_001_NM</normal>
+          <material>CS_MRSADLER_FS1_SKIRT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_TEETH_000</drawable>
+          <albedo>CS_MRSADLER_FS1_TEETH_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_TEETH_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_TEETH_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.93500000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.56000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags/>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_outfit_endless_summer</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>slod_female_pants_hat_jacket</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_COAT_002</drawable>
+          <albedo>CS_MRSADLER_FS1_COAT_002_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_COAT_002_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_COAT_002_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HAT_000</drawable>
+          <albedo>CS_MRSADLER_FS1_HAT_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HAT_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HAT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_CHAPS_000</drawable>
+          <albedo>CS_MRSADLER_FS1_CHAPS_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_CHAPS_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_CHAPS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SCARF_001</drawable>
+          <albedo>CS_MRSADLER_FS1_SCARF_001_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SCARF_001_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_SCARF_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SHAWL_002</drawable>
+          <albedo>CS_MRSADLER_FS1_SHAWL_002_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SHAWL_002_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_SHAWL_002_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_PANTS_004</drawable>
+          <albedo>CS_MRSADLER_FS1_PANTS_001_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_PANTS_001_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_PANTS_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SHIRT_003</drawable>
+          <albedo>CS_MRSADLER_FS1_SHIRT_008_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SHIRT_008_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_SHIRT_008_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_BOOT_001</drawable>
+          <albedo>CS_MRSADLER_FS1_BOOT_001_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_BOOT_001_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_BOOT_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_BANDOLIER_000</drawable>
+          <albedo>CS_MRSADLER_FS1_BANDOLIER_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_BANDOLIER_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_BANDOLIER_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_BELT_000</drawable>
+          <albedo>CS_MRSADLER_FS1_BELT_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_BELT_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_BELT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HOLSTER_BELT_001</drawable>
+          <albedo>CS_MRSADLER_FS1_HOLSTER_BELT_001_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HOLSTER_BELT_001_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HOLSTER_BELT_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HOLSTER_CUP_003</drawable>
+          <albedo>CS_MRSADLER_FS1_HOLSTER_CUP_003_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HOLSTER_CUP_003_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HOLSTER_CUP_003_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HOLSTER_CUP_004</drawable>
+          <albedo>CS_MRSADLER_FS1_HOLSTER_CUP_001_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HOLSTER_CUP_001_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HOLSTER_CUP_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_RING_000</drawable>
+          <albedo>CS_MRSADLER_FS1_RING_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_RING_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_RING_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HAIR_001</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="31"/>
+          <tint1 value="50"/>
+          <tint2 value="75"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYEBROWS_000</drawable>
+          <albedo>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HEAD_000</drawable>
+          <albedo>CS_MRSADLER_FS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_NUDE_UPPER_000</drawable>
+          <albedo>CS_MRSADLER_FS1_NUDE_UPPER_000_C0_000_AB</albedo>
+          <normal>HAND_FR1_000_C0_000_NM</normal>
+          <material>HAND_FR1_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_TEETH_000</drawable>
+          <albedo>CS_MRSADLER_FS1_TEETH_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_TEETH_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_TEETH_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYES_000</drawable>
+          <albedo>EYES_GEN_0000_C0_999_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette>METAPED_TINT_EYE</palette>
+          <tint0 value="3"/>
+          <tint1 value="48"/>
+          <tint2 value="42"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYE_CAP_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.93500000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.56000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags>
+        <Item>no_gore_hand</Item>
+        <Item>no_gore_head</Item>
+      </tags>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_outfit_endless_summer_barefoot</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>slod_female_pants_hat_jacket</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_COAT_002</drawable>
+          <albedo>CS_MRSADLER_FS1_COAT_002_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_COAT_002_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_COAT_002_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HAT_000</drawable>
+          <albedo>CS_MRSADLER_FS1_HAT_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HAT_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HAT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_CHAPS_000</drawable>
+          <albedo>CS_MRSADLER_FS1_CHAPS_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_CHAPS_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_CHAPS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SCARF_001</drawable>
+          <albedo>CS_MRSADLER_FS1_SCARF_001_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SCARF_001_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_SCARF_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SHAWL_002</drawable>
+          <albedo>CS_MRSADLER_FS1_SHAWL_002_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SHAWL_002_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_SHAWL_002_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_PANTS_004</drawable>
+          <albedo>CS_MRSADLER_FS1_PANTS_001_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_PANTS_001_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_PANTS_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SHIRT_003</drawable>
+          <albedo>CS_MRSADLER_FS1_SHIRT_008_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SHIRT_008_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_SHIRT_008_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_BANDOLIER_000</drawable>
+          <albedo>CS_MRSADLER_FS1_BANDOLIER_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_BANDOLIER_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_BANDOLIER_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_BELT_000</drawable>
+          <albedo>CS_MRSADLER_FS1_BELT_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_BELT_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_BELT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HOLSTER_BELT_001</drawable>
+          <albedo>CS_MRSADLER_FS1_HOLSTER_BELT_001_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HOLSTER_BELT_001_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HOLSTER_BELT_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HOLSTER_CUP_003</drawable>
+          <albedo>CS_MRSADLER_FS1_HOLSTER_CUP_003_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HOLSTER_CUP_003_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HOLSTER_CUP_003_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HOLSTER_CUP_004</drawable>
+          <albedo>CS_MRSADLER_FS1_HOLSTER_CUP_001_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HOLSTER_CUP_001_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HOLSTER_CUP_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_RING_000</drawable>
+          <albedo>CS_MRSADLER_FS1_RING_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_RING_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_RING_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HAIR_001</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="31"/>
+          <tint1 value="50"/>
+          <tint2 value="75"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYEBROWS_000</drawable>
+          <albedo>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HEAD_000</drawable>
+          <albedo>CS_MRSADLER_FS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mrsadler_fs1_nude_lower_003</drawable>
+          <albedo>FEET_FR1_000_C0_000_AB</albedo>
+          <normal>FEET_FR1_000_C0_000_NM</normal>
+          <material>FEET_FR1_000_C0_000_M</material>
+          <palette>METAPED_TINT_GENERIC</palette>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_NUDE_UPPER_000</drawable>
+          <albedo>CS_MRSADLER_FS1_NUDE_UPPER_000_C0_000_AB</albedo>
+          <normal>HAND_FR1_000_C0_000_NM</normal>
+          <material>HAND_FR1_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_TEETH_000</drawable>
+          <albedo>CS_MRSADLER_FS1_TEETH_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_TEETH_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_TEETH_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYES_000</drawable>
+          <albedo>EYES_GEN_0000_C0_999_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette>METAPED_TINT_EYE</palette>
+          <tint0 value="3"/>
+          <tint1 value="48"/>
+          <tint2 value="42"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYE_CAP_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.93500000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.56000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags/>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_outfit_endless_summer_fancy</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>slod_female_pants_hat_jacket</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_COAT_002</drawable>
+          <albedo>CS_MRSADLER_FS1_COAT_002_C0_001_AB</albedo>
+          <normal>CS_MRSADLER_FS1_COAT_002_C0_001_NM</normal>
+          <material>CS_MRSADLER_FS1_COAT_002_C0_001_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HAT_000</drawable>
+          <albedo>CS_MRSADLER_FS1_HAT_000_C0_001_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HAT_000_C0_001_NM</normal>
+          <material>CS_MRSADLER_FS1_HAT_000_C0_001_M</material>
+          <palette>METAPED_TINT_HAT</palette>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_CHAPS_000</drawable>
+          <albedo>CS_MRSADLER_FS1_CHAPS_000_C0_001_AB</albedo>
+          <normal>CS_MRSADLER_FS1_CHAPS_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_CHAPS_000_C0_001_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SHAWL_002</drawable>
+          <albedo>CS_MRSADLER_FS1_SHAWL_002_C0_001_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SHAWL_002_C0_001_NM</normal>
+          <material>CS_MRSADLER_FS1_SHAWL_002_C0_001_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_VEST_001</drawable>
+          <albedo>CS_MRSADLER_FS1_VEST_000_C0_001_AB</albedo>
+          <normal>CS_MRSADLER_FS1_VEST_000_C0_001_NM</normal>
+          <material>CS_MRSADLER_FS1_VEST_000_C0_001_M</material>
+          <palette>METAPED_TINT_GENERIC</palette>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_PANTS_005</drawable>
+          <albedo>CS_MRSADLER_FS1_PANTS_000_C0_001_AB</albedo>
+          <normal>CS_MRSADLER_FS1_PANTS_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_PANTS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SHIRT_009</drawable>
+          <albedo>CS_MRSADLER_FS1_SHIRT_008_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SHIRT_008_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_SHIRT_008_C0_000_M</material>
+          <palette>METAPED_TINT_GENERIC</palette>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_BOOT_001</drawable>
+          <albedo>CS_MRSADLER_FS1_BOOT_001_C0_001_AB</albedo>
+          <normal>CS_MRSADLER_FS1_BOOT_001_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_BOOT_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_BANDOLIER_000</drawable>
+          <albedo>CS_MRSADLER_FS1_BANDOLIER_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_BANDOLIER_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_BANDOLIER_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HOLSTER_BELT_001</drawable>
+          <albedo>CS_MRSADLER_FS1_HOLSTER_BELT_001_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HOLSTER_BELT_001_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HOLSTER_BELT_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HOLSTER_CUP_000</drawable>
+          <albedo>CS_MRSADLER_FS1_HOLSTER_CUP_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HOLSTER_CUP_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HOLSTER_CUP_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HAIR_001</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="31"/>
+          <tint1 value="55"/>
+          <tint2 value="75"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYEBROWS_000</drawable>
+          <albedo>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HEAD_000</drawable>
+          <albedo>CS_MRSADLER_FS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_NUDE_UPPER_000</drawable>
+          <albedo>CS_MRSADLER_FS1_NUDE_UPPER_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_NUDE_UPPER_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_NUDE_UPPER_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_TEETH_000</drawable>
+          <albedo>CS_MRSADLER_FS1_TEETH_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_TEETH_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_TEETH_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYES_000</drawable>
+          <albedo>EYES_GEN_0000_C0_999_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette>METAPED_TINT_EYE</palette>
+          <tint0 value="3"/>
+          <tint1 value="48"/>
+          <tint2 value="42"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYE_CAP_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.93500000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.56000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags/>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_outfit_endless_summer_fancy_wounded</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>slod_female_pants_jacket</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_COAT_002</drawable>
+          <albedo>CS_MRSADLER_FS1_COAT_002_C0_001_AB</albedo>
+          <normal>CS_MRSADLER_FS1_COAT_002_C0_001_NM</normal>
+          <material>CS_MRSADLER_FS1_COAT_002_C0_001_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_BANDAGES_000</drawable>
+          <albedo>CS_MRSADLER_FS1_BANDAGES_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_BANDAGES_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_BANDAGES_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_CHAPS_000</drawable>
+          <albedo>CS_MRSADLER_FS1_CHAPS_000_C0_001_AB</albedo>
+          <normal>CS_MRSADLER_FS1_CHAPS_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_CHAPS_000_C0_001_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SHAWL_002</drawable>
+          <albedo>CS_MRSADLER_FS1_SHAWL_002_C0_001_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SHAWL_002_C0_001_NM</normal>
+          <material>CS_MRSADLER_FS1_SHAWL_002_C0_001_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_PANTS_005</drawable>
+          <albedo>CS_MRSADLER_FS1_PANTS_000_C0_001_AB</albedo>
+          <normal>CS_MRSADLER_FS1_PANTS_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_PANTS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SHIRT_010</drawable>
+          <albedo>CS_MRSADLER_FS1_SHIRT_010_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SHIRT_010_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_SHIRT_010_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_BOOT_001</drawable>
+          <albedo>CS_MRSADLER_FS1_BOOT_001_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_BOOT_001_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_BOOT_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HOLSTER_BELT_001</drawable>
+          <albedo>CS_MRSADLER_FS1_HOLSTER_BELT_001_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HOLSTER_BELT_001_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HOLSTER_BELT_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HOLSTER_CUP_000</drawable>
+          <albedo>CS_MRSADLER_FS1_HOLSTER_CUP_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HOLSTER_CUP_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HOLSTER_CUP_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HAIR_001</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="31"/>
+          <tint1 value="55"/>
+          <tint2 value="75"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYEBROWS_000</drawable>
+          <albedo>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HEAD_000</drawable>
+          <albedo>CS_MRSADLER_FS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_NUDE_UPPER_001</drawable>
+          <albedo>CS_MRSADLER_FS1_NUDE_UPPER_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_NUDE_UPPER_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_NUDE_UPPER_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_TEETH_000</drawable>
+          <albedo>CS_MRSADLER_FS1_TEETH_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_TEETH_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_TEETH_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYES_000</drawable>
+          <albedo>EYES_GEN_0000_C0_999_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette>METAPED_TINT_EYE</palette>
+          <tint0 value="3"/>
+          <tint1 value="48"/>
+          <tint2 value="42"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYE_CAP_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.87000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags/>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_outfit_endless_summer_sadie_5</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>slod_female_pants_hat</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_BANDOLIER_001</drawable>
+          <albedo>CS_MRSADLER_FS1_BANDOLIER_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_BANDOLIER_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_BANDOLIER_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_BELT_000</drawable>
+          <albedo>CS_MRSADLER_FS1_BELT_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_BELT_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_BELT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_BOOT_001</drawable>
+          <albedo>CS_MRSADLER_FS1_BOOT_001_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_BOOT_001_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_BOOT_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_CHAPS_000</drawable>
+          <albedo>CS_MRSADLER_FS1_CHAPS_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_CHAPS_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_CHAPS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYE_CAP_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYEBROWS_000</drawable>
+          <albedo>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYES_000</drawable>
+          <albedo>EYES_GEN_0000_C0_999_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette>METAPED_TINT_EYE</palette>
+          <tint0 value="3"/>
+          <tint1 value="48"/>
+          <tint2 value="42"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_GLOVES_001</drawable>
+          <albedo>CS_MRSADLER_FS1_GLOVES_001_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_GLOVES_001_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_GLOVES_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HAIR_001</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="30"/>
+          <tint1 value="51"/>
+          <tint2 value="75"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HAT_000</drawable>
+          <albedo>CS_MRSADLER_FS1_HAT_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HAT_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HAT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HEAD_000</drawable>
+          <albedo>CS_MRSADLER_FS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HOLSTER_BELT_001</drawable>
+          <albedo>CS_MRSADLER_FS1_HOLSTER_BELT_001_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HOLSTER_BELT_001_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HOLSTER_BELT_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HOLSTER_CUP_000</drawable>
+          <albedo>CS_MRSADLER_FS1_HOLSTER_CUP_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HOLSTER_CUP_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HOLSTER_CUP_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_NUDE_UPPER_003</drawable>
+          <albedo>CS_MRSADLER_FS1_NUDE_UPPER_000_C0_000_AB</albedo>
+          <normal>HAND_FR1_000_C0_000_NM</normal>
+          <material>HAND_FR1_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_PANTS_004</drawable>
+          <albedo>CS_MRSADLER_FS1_PANTS_001_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_PANTS_001_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_PANTS_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SCARF_001</drawable>
+          <albedo>CS_MRSADLER_FS1_SCARF_001_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SCARF_001_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_SCARF_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SHIRT_008</drawable>
+          <albedo>CS_MRSADLER_FS1_SHIRT_008_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SHIRT_008_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_SHIRT_008_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SUSPENDERS_001</drawable>
+          <albedo>CS_MRSADLER_FS1_SUSPENDERS_001_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SUSPENDERS_001_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_SUSPENDERS_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_TEETH_000</drawable>
+          <albedo>CS_MRSADLER_FS1_TEETH_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_TEETH_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_TEETH_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.93500000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.56000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags/>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_outfit_endless_summer_wedding</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>SLOD_FEMALE</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_BELT_004</drawable>
+          <albedo>CS_MRSADLER_FS1_BELT_004_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_BELT_004_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_BELT_004_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_BOOT_002</drawable>
+          <albedo>CS_MRSADLER_FS1_BOOT_002_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_BOOT_002_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_BOOT_002_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYE_CAP_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYEBROWS_000</drawable>
+          <albedo>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYES_000</drawable>
+          <albedo>EYES_GEN_0000_C0_999_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette>METAPED_TINT_EYE</palette>
+          <tint0 value="3"/>
+          <tint1 value="48"/>
+          <tint2 value="42"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HAIR_004</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="30"/>
+          <tint1 value="51"/>
+          <tint2 value="75"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HEAD_000</drawable>
+          <albedo>CS_MRSADLER_FS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_NUDE_LOWER_004</drawable>
+          <albedo>FEET_FR1_000_C0_000_AB</albedo>
+          <normal>FEET_FR1_000_C0_000_NM</normal>
+          <material>FEET_FR1_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_NUDE_UPPER_001</drawable>
+          <albedo>CS_MRSADLER_FS1_NUDE_UPPER_000_C0_000_AB</albedo>
+          <normal>HAND_FR1_000_C0_000_NM</normal>
+          <material>HAND_FR1_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_RING_000</drawable>
+          <albedo>CS_MRSADLER_FS1_RING_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_RING_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_RING_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SHIRT_007</drawable>
+          <albedo>CS_MRSADLER_FS1_SHIRT_007_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SHIRT_007_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_SHIRT_007_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SKIRT_002</drawable>
+          <albedo>CS_MRSADLER_FS1_SKIRT_002_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SKIRT_002_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_SKIRT_002_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_TEETH_000</drawable>
+          <albedo>CS_MRSADLER_FS1_TEETH_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_TEETH_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_TEETH_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.93500000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.56000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags/>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_outfit_es_cold_weather</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>slod_female_pants_hat_jacket</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_CHAPS_000</drawable>
+          <albedo>CS_MRSADLER_FS1_CHAPS_000_C0_001_AB</albedo>
+          <normal>CS_MRSADLER_FS1_CHAPS_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_CHAPS_000_C0_001_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_COAT_002</drawable>
+          <albedo>CS_MRSADLER_FS1_COAT_002_C0_001_AB</albedo>
+          <normal>CS_MRSADLER_FS1_COAT_002_C0_001_NM</normal>
+          <material>CS_MRSADLER_FS1_COAT_002_C0_001_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HAT_000</drawable>
+          <albedo>CS_MRSADLER_FS1_HAT_000_C0_001_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HAT_000_C0_001_NM</normal>
+          <material>CS_MRSADLER_FS1_HAT_000_C0_001_M</material>
+          <palette>METAPED_TINT_HAT</palette>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SCARF_003</drawable>
+          <albedo>CS_MRSADLER_FS1_SCARF_003_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SCARF_003_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_SCARF_003_C0_000_M</material>
+          <palette>METAPED_TINT_GENERIC</palette>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SHAWL_002</drawable>
+          <albedo>CS_MRSADLER_FS1_SHAWL_002_C0_001_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SHAWL_002_C0_001_NM</normal>
+          <material>CS_MRSADLER_FS1_SHAWL_002_C0_001_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_VEST_001</drawable>
+          <albedo>CS_MRSADLER_FS1_VEST_000_C0_001_AB</albedo>
+          <normal>CS_MRSADLER_FS1_VEST_000_C0_001_NM</normal>
+          <material>CS_MRSADLER_FS1_VEST_000_C0_001_M</material>
+          <palette>METAPED_TINT_GENERIC</palette>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_PANTS_005</drawable>
+          <albedo>CS_MRSADLER_FS1_PANTS_000_C0_001_AB</albedo>
+          <normal>CS_MRSADLER_FS1_PANTS_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_PANTS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SHIRT_009</drawable>
+          <albedo>CS_MRSADLER_FS1_SHIRT_008_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SHIRT_008_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_SHIRT_008_C0_000_M</material>
+          <palette>METAPED_TINT_GENERIC</palette>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_BOOT_001</drawable>
+          <albedo>CS_MRSADLER_FS1_BOOT_001_C0_001_AB</albedo>
+          <normal>CS_MRSADLER_FS1_BOOT_001_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_BOOT_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_GLOVES_001</drawable>
+          <albedo>CS_MRSADLER_FS1_GLOVES_001_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_GLOVES_001_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_GLOVES_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_BANDOLIER_000</drawable>
+          <albedo>CS_MRSADLER_FS1_BANDOLIER_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_BANDOLIER_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_BANDOLIER_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HOLSTER_BELT_001</drawable>
+          <albedo>CS_MRSADLER_FS1_HOLSTER_BELT_001_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HOLSTER_BELT_001_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HOLSTER_BELT_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HOLSTER_CUP_000</drawable>
+          <albedo>CS_MRSADLER_FS1_HOLSTER_CUP_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HOLSTER_CUP_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HOLSTER_CUP_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HAIR_001</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="31"/>
+          <tint1 value="55"/>
+          <tint2 value="75"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYEBROWS_000</drawable>
+          <albedo>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HEAD_000</drawable>
+          <albedo>CS_MRSADLER_FS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_TEETH_000</drawable>
+          <albedo>CS_MRSADLER_FS1_TEETH_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_TEETH_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_TEETH_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYES_000</drawable>
+          <albedo>EYES_GEN_0000_C0_999_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette>METAPED_TINT_EYE</palette>
+          <tint0 value="3"/>
+          <tint1 value="48"/>
+          <tint2 value="42"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYE_CAP_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.93500000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.56000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags>
+        <Item>no_gore_hand</Item>
+        <Item>no_gore_head</Item>
+      </tags>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_outfit_heist</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>SLOD_FEMALE_SKIRT_HAT</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_BELT_002</drawable>
+          <albedo>CS_MRSADLER_FS1_BELT_002_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_BELT_002_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_BELT_002_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_BOOT_000</drawable>
+          <albedo>CS_MRSADLER_FS1_BOOT_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_BOOT_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_BOOT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYE_CAP_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYEBROWS_000</drawable>
+          <albedo>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYES_000</drawable>
+          <albedo>EYES_GEN_0000_C0_999_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette>METAPED_TINT_EYE</palette>
+          <tint0 value="3"/>
+          <tint1 value="48"/>
+          <tint2 value="42"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_FRILL_000</drawable>
+          <albedo>CS_MRSADLER_FS1_FRILL_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_FRILL_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_FRILL_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_GORGET_000</drawable>
+          <albedo>CS_MRSADLER_FS1_GORGET_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_GORGET_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_GORGET_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mrsadler_fs1_hair_000</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="30"/>
+          <tint1 value="51"/>
+          <tint2 value="75"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HAT_001</drawable>
+          <albedo>CS_MRSADLER_FS1_HAT_001_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HAT_001_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HAT_001_C0_000_M</material>
+          <palette>METAPED_TINT_HAT</palette>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HEAD_000</drawable>
+          <albedo>CS_MRSADLER_FS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_NUDE_UPPER_000</drawable>
+          <albedo>CS_MRSADLER_FS1_NUDE_UPPER_000_C0_000_AB</albedo>
+          <normal>HAND_FR1_000_C0_000_NM</normal>
+          <material>HAND_FR1_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_RING_000</drawable>
+          <albedo>CS_MRSADLER_FS1_RING_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_RING_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_RING_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SHIRT_004</drawable>
+          <albedo>CS_MRSADLER_FS1_SHIRT_004_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SHIRT_004_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_SHIRT_004_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SKIRT_001</drawable>
+          <albedo>CS_MRSADLER_FS1_SKIRT_001_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SKIRT_001_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_SKIRT_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_TEETH_000</drawable>
+          <albedo>CS_MRSADLER_FS1_TEETH_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_TEETH_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_TEETH_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="3437"/>
+          <value value="-0.49299700"/>
+        </Item>
+        <Item>
+          <id value="9584"/>
+          <value value="0.14200000"/>
+        </Item>
+        <Item>
+          <id value="16009"/>
+          <value value="-0.28900000"/>
+        </Item>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.52400100"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-1.00000000"/>
+        </Item>
+        <Item>
+          <id value="9584"/>
+          <value value="0.14200000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags>
+        <Item>no_gore_hand</Item>
+        <Item>no_gore_head</Item>
+      </tags>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>META_OUTFIT_KIDNAPPED</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>SLOD_FEMALE_PANTS</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="0.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_BOOT_001</drawable>
+          <albedo>CS_MRSADLER_FS1_BOOT_001_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_BOOT_001_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_BOOT_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYE_CAP_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYEBROWS_000</drawable>
+          <albedo>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYES_000</drawable>
+          <albedo>EYES_GEN_0000_C0_999_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette>METAPED_TINT_EYE</palette>
+          <tint0 value="3"/>
+          <tint1 value="48"/>
+          <tint2 value="42"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mrsadler_fs1_hair_000</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="30"/>
+          <tint1 value="51"/>
+          <tint2 value="75"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HEAD_000</drawable>
+          <albedo>CS_MRSADLER_FS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_NECKLACE_000</drawable>
+          <albedo>CS_MRSADLER_FS1_NECKLACE_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_NECKLACE_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_NECKLACE_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_NUDE_UPPER_000</drawable>
+          <albedo>CS_MRSADLER_FS1_NUDE_UPPER_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_NUDE_UPPER_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_NUDE_UPPER_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_PANTS_002</drawable>
+          <albedo>CS_MRSADLER_FS1_PANTS_002_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_PANTS_002_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_PANTS_002_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_RING_000</drawable>
+          <albedo>CS_MRSADLER_FS1_RING_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_RING_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_RING_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SHIRT_000</drawable>
+          <albedo>CS_MRSADLER_FS1_SHIRT_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SHIRT_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_SHIRT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_TEETH_000</drawable>
+          <albedo>CS_MRSADLER_FS1_TEETH_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_TEETH_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_TEETH_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_VEST_000</drawable>
+          <albedo>CS_MRSADLER_FS1_VEST_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_VEST_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_VEST_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="16009"/>
+          <value value="0.00000000"/>
+        </Item>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.87000000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.40000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags>
+        <Item>no_gore_hand</Item>
+        <Item>no_gore_head</Item>
+      </tags>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>META_OUTFIT_MP_COLD_WEATHER</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd/>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_COAT_003</drawable>
+          <albedo>CS_MRSADLER_FS1_COAT_003_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_COAT_003_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_COAT_003_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SHIRT_011_UNDER_COAT</drawable>
+          <albedo>CS_MRSADLER_FS1_SHIRT_011_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SHIRT_011_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_SHIRT_011_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SKIRT_003</drawable>
+          <albedo>CS_MRSADLER_FS1_SKIRT_003_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SKIRT_003_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_SKIRT_003_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_BOOT_002</drawable>
+          <albedo>CS_MRSADLER_FS1_BOOT_002_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_BOOT_002_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_BOOT_002_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_BELT_006</drawable>
+          <albedo>CS_MRSADLER_FS1_BELT_005_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_BELT_005_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_BELT_005_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SHAWL_004</drawable>
+          <albedo>CS_MRSADLER_FS1_SHAWL_004_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SHAWL_004_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_SHAWL_004_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HAIR_006</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="30"/>
+          <tint1 value="51"/>
+          <tint2 value="75"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYEBROWS_000</drawable>
+          <albedo>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HEAD_000</drawable>
+          <albedo>CS_MRSADLER_FS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_TEETH_000</drawable>
+          <albedo>CS_MRSADLER_FS1_TEETH_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_TEETH_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_TEETH_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_GLOVES_000</drawable>
+          <albedo>CS_SUSANGRIMSHAW_FS1_GLOVES_000_C0_000_AB</albedo>
+          <normal>CS_SUSANGRIMSHAW_FS1_GLOVES_000_C0_000_NM</normal>
+          <material>CS_SUSANGRIMSHAW_FS1_GLOVES_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYES_000</drawable>
+          <albedo>EYES_GEN_0000_C0_999_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette>METAPED_TINT_EYE</palette>
+          <tint0 value="1"/>
+          <tint1 value="43"/>
+          <tint2 value="45"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYE_CAP_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.87000000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.40000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags/>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>META_OUTFIT_MP_GUN4HIRE</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>SLOD_FEMALE_SKIRTBIG</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SHIRT_011</drawable>
+          <albedo>CS_MRSADLER_FS1_SHIRT_011_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SHIRT_011_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_SHIRT_011_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SKIRT_003</drawable>
+          <albedo>CS_MRSADLER_FS1_SKIRT_003_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SKIRT_003_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_SKIRT_003_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_BOOT_002</drawable>
+          <albedo>CS_MRSADLER_FS1_BOOT_002_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_BOOT_002_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_BOOT_002_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_BELT_005</drawable>
+          <albedo>CS_MRSADLER_FS1_BELT_005_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_BELT_005_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_BELT_005_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SHAWL_003</drawable>
+          <albedo>CS_MRSADLER_FS1_SHAWL_003_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SHAWL_003_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_SHAWL_003_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mrsadler_fs1_hair_000</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="30"/>
+          <tint1 value="51"/>
+          <tint2 value="75"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYEBROWS_000</drawable>
+          <albedo>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HEAD_000</drawable>
+          <albedo>CS_MRSADLER_FS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_TEETH_000</drawable>
+          <albedo>CS_MRSADLER_FS1_TEETH_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_TEETH_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_TEETH_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_NUDE_UPPER_004</drawable>
+          <albedo>CS_MRSADLER_FS1_NUDE_UPPER_000_C0_000_AB</albedo>
+          <normal>HAND_FR1_000_C0_000_NM</normal>
+          <material>HAND_FR1_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYES_000</drawable>
+          <albedo>EYES_GEN_0000_C0_999_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette>METAPED_TINT_EYE</palette>
+          <tint0 value="1"/>
+          <tint1 value="43"/>
+          <tint2 value="45"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYE_CAP_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.87000000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.40000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags/>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_outfit_nightgown</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>SLOD_FEMALE_PANTS</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="0.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYE_CAP_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYEBROWS_000</drawable>
+          <albedo>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYES_000</drawable>
+          <albedo>EYES_GEN_0000_C0_999_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette>METAPED_TINT_EYE</palette>
+          <tint0 value="2"/>
+          <tint1 value="48"/>
+          <tint2 value="48"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mrsadler_fs1_hair_005</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="30"/>
+          <tint1 value="51"/>
+          <tint2 value="75"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HEAD_000</drawable>
+          <albedo>CS_MRSADLER_FS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_NIGHTGOWN_000</drawable>
+          <albedo>CS_MRSADLER_FS1_NIGHTGOWN_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_NIGHTGOWN_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_NIGHTGOWN_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="3"/>
+          <tint1 value="48"/>
+          <tint2 value="42"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_NUDE_LOWER_001</drawable>
+          <albedo>CS_MRSADLER_FS1_NUDE_LOWER_001_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_NUDE_LOWER_001_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_NUDE_LOWER_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_NUDE_UPPER_002</drawable>
+          <albedo>CS_MRSADLER_FS1_NUDE_UPPER_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_NUDE_UPPER_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_NUDE_UPPER_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_RING_000</drawable>
+          <albedo>CS_MRSADLER_FS1_RING_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_RING_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_RING_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_TEETH_000</drawable>
+          <albedo>CS_MRSADLER_FS1_TEETH_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_TEETH_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_TEETH_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="16009"/>
+          <value value="0.00000000"/>
+        </Item>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.87000000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.40000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags>
+        <Item>no_gore_hand</Item>
+        <Item>no_gore_head</Item>
+      </tags>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_outfit_nightgown_cold</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>SLOD_FEMALE_PANTS</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="0.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_BOOT_000</drawable>
+          <albedo>CS_MRSADLER_FS1_BOOT_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_BOOT_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_BOOT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYE_CAP_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYEBROWS_000</drawable>
+          <albedo>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYES_000</drawable>
+          <albedo>EYES_GEN_0000_C0_999_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette>METAPED_TINT_EYE</palette>
+          <tint0 value="3"/>
+          <tint1 value="48"/>
+          <tint2 value="42"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mrsadler_fs1_hair_005</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="30"/>
+          <tint1 value="51"/>
+          <tint2 value="75"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HEAD_000</drawable>
+          <albedo>CS_MRSADLER_FS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_NIGHTGOWN_000</drawable>
+          <albedo>CS_MRSADLER_FS1_NIGHTGOWN_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_NIGHTGOWN_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_NIGHTGOWN_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_NUDE_LOWER_002</drawable>
+          <albedo>CS_MRSADLER_FS1_NUDE_LOWER_001_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_NUDE_LOWER_001_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_NUDE_LOWER_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_NUDE_UPPER_002</drawable>
+          <albedo>CS_MRSADLER_FS1_NUDE_UPPER_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_NUDE_UPPER_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_NUDE_UPPER_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_RING_000</drawable>
+          <albedo>CS_MRSADLER_FS1_RING_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_RING_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_RING_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_TEETH_000</drawable>
+          <albedo>CS_MRSADLER_FS1_TEETH_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_TEETH_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_TEETH_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="16009"/>
+          <value value="0.00000000"/>
+        </Item>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.87000000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.40000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags>
+        <Item>no_gore_hand</Item>
+        <Item>no_gore_head</Item>
+      </tags>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_outfit_outlaw</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>slod_female_pants_hat</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HAT_000</drawable>
+          <albedo>CS_MRSADLER_FS1_HAT_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HAT_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HAT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SCARF_002</drawable>
+          <albedo>CS_MRSADLER_FS1_SCARF_002_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SCARF_002_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_SCARF_002_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_PANTS_001</drawable>
+          <albedo>CS_MRSADLER_FS1_PANTS_001_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_PANTS_001_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_PANTS_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SHIRT_002</drawable>
+          <albedo>CS_MRSADLER_FS1_SHIRT_002_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SHIRT_002_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_SHIRT_002_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_BOOT_001</drawable>
+          <albedo>CS_MRSADLER_FS1_BOOT_001_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_BOOT_001_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_BOOT_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_BELT_000</drawable>
+          <albedo>CS_MRSADLER_FS1_BELT_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_BELT_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_BELT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HOLSTER_BELT_002</drawable>
+          <albedo>CS_MRSADLER_FS1_HOLSTER_BELT_002_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HOLSTER_BELT_002_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HOLSTER_BELT_002_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HOLSTER_CUP_001</drawable>
+          <albedo>CS_MRSADLER_FS1_HOLSTER_CUP_001_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HOLSTER_CUP_001_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HOLSTER_CUP_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_KNIFE_HOLSTER_000</drawable>
+          <albedo>CS_MRSADLER_FS1_KNIFE_HOLSTER_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_KNIFE_HOLSTER_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_KNIFE_HOLSTER_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_NECKLACE_002</drawable>
+          <albedo>CS_MRSADLER_FS1_NECKLACE_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_NECKLACE_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_NECKLACE_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_RING_000</drawable>
+          <albedo>CS_MRSADLER_FS1_RING_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_RING_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_RING_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HAIR_003</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="30"/>
+          <tint1 value="51"/>
+          <tint2 value="75"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYEBROWS_000</drawable>
+          <albedo>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HEAD_000</drawable>
+          <albedo>CS_MRSADLER_FS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_NUDE_UPPER_001</drawable>
+          <albedo>CS_MRSADLER_FS1_NUDE_UPPER_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_NUDE_UPPER_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_NUDE_UPPER_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_TEETH_000</drawable>
+          <albedo>CS_MRSADLER_FS1_TEETH_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_TEETH_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_TEETH_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYES_000</drawable>
+          <albedo>EYES_GEN_0000_C0_999_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette>METAPED_TINT_EYE</palette>
+          <tint0 value="3"/>
+          <tint1 value="48"/>
+          <tint2 value="42"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYE_CAP_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.93500000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.56000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags>
+        <Item>no_gore_hand</Item>
+        <Item>no_gore_head</Item>
+      </tags>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>META_OUTFIT_WARM_WEATHER</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>SLOD_FEMALE_SKIRTBIG</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_VEST_000</drawable>
+          <albedo>CS_MRSADLER_FS1_VEST_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_VEST_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_VEST_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SHIRT_000</drawable>
+          <albedo>CS_MRSADLER_FS1_SHIRT_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SHIRT_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_SHIRT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SKIRT_000</drawable>
+          <albedo>CS_MRSADLER_FS1_SKIRT_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SKIRT_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_SKIRT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_BOOT_000</drawable>
+          <albedo>CS_MRSADLER_FS1_BOOT_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_BOOT_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_BOOT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_NECKLACE_000</drawable>
+          <albedo>CS_MRSADLER_FS1_NECKLACE_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_NECKLACE_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_NECKLACE_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_RING_000</drawable>
+          <albedo>CS_MRSADLER_FS1_RING_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_RING_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_RING_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mrsadler_fs1_hair_000</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="30"/>
+          <tint1 value="51"/>
+          <tint2 value="75"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYEBROWS_000</drawable>
+          <albedo>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HEAD_000</drawable>
+          <albedo>CS_MRSADLER_FS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_NUDE_LOWER_000</drawable>
+          <albedo>FEET_FR1_000_C1_008_AB</albedo>
+          <normal>FEET_FR1_000_C0_000_NM</normal>
+          <material>FEET_FR1_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_NUDE_UPPER_000</drawable>
+          <albedo>CS_MRSADLER_FS1_NUDE_UPPER_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_NUDE_UPPER_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_NUDE_UPPER_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_TEETH_000</drawable>
+          <albedo>CS_MRSADLER_FS1_TEETH_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_TEETH_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_TEETH_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYES_000</drawable>
+          <albedo>EYES_GEN_0000_C0_999_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette>METAPED_TINT_EYE</palette>
+          <tint0 value="3"/>
+          <tint1 value="48"/>
+          <tint2 value="42"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYE_CAP_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.93500000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.56000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags>
+        <Item>no_gore_hand</Item>
+        <Item>no_gore_head</Item>
+      </tags>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_outfit_warm_weather_alt_001</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>slod_female_pants_hat</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_BELT_003</drawable>
+          <albedo>CS_MRSADLER_FS1_BELT_003_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_BELT_003_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_BELT_003_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_BOOT_001</drawable>
+          <albedo>CS_MRSADLER_FS1_BOOT_001_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_BOOT_001_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_BOOT_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYE_CAP_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYEBROWS_000</drawable>
+          <albedo>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYES_000</drawable>
+          <albedo>EYES_GEN_0000_C0_999_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette>METAPED_TINT_EYE</palette>
+          <tint0 value="2"/>
+          <tint1 value="48"/>
+          <tint2 value="42"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HAIR_001</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="31"/>
+          <tint1 value="50"/>
+          <tint2 value="75"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HAT_000</drawable>
+          <albedo>CS_MRSADLER_FS1_HAT_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HAT_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HAT_000_C0_000_M</material>
+          <palette>METAPED_TINT_HAT</palette>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HEAD_000</drawable>
+          <albedo>CS_MRSADLER_FS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HOLSTER_BELT_000</drawable>
+          <albedo>CS_MRSADLER_FS1_HOLSTER_BELT_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HOLSTER_BELT_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HOLSTER_BELT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HOLSTER_CUP_002</drawable>
+          <albedo>CS_MRSADLER_FS1_HOLSTER_CUP_002_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HOLSTER_CUP_002_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HOLSTER_CUP_002_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_NECKLACE_001</drawable>
+          <albedo>CS_MRSADLER_FS1_NECKLACE_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_NECKLACE_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_NECKLACE_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_NUDE_UPPER_004</drawable>
+          <albedo>CS_MRSADLER_FS1_NUDE_UPPER_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_NUDE_UPPER_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_NUDE_UPPER_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_PANTS_003</drawable>
+          <albedo>CS_MRSADLER_FS1_PANTS_003_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_PANTS_003_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_PANTS_003_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_RING_000</drawable>
+          <albedo>CS_MRSADLER_FS1_RING_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_RING_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_RING_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SHIRT_005</drawable>
+          <albedo>CS_MRSADLER_FS1_SHIRT_005_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SHIRT_005_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_SHIRT_005_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SUSPENDERS_000</drawable>
+          <albedo>CS_MRSADLER_FS1_SUSPENDERS_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SUSPENDERS_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_SUSPENDERS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_TEETH_000</drawable>
+          <albedo>CS_MRSADLER_FS1_TEETH_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_TEETH_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_TEETH_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="52553"/>
+          <value value="-0.00400000"/>
+        </Item>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.93500000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.56000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags>
+        <Item>no_gore_hand</Item>
+        <Item>no_gore_head</Item>
+      </tags>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_outfit_warm_weather_pants</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>slod_female_pants_hat</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_BELT_003</drawable>
+          <albedo>CS_MRSADLER_FS1_BELT_003_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_BELT_003_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_BELT_003_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_BOOT_001</drawable>
+          <albedo>CS_MRSADLER_FS1_BOOT_001_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_BOOT_001_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_BOOT_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYE_CAP_000</drawable>
+          <albedo>EYE_CAP_GEN_0000_C0_000_AB</albedo>
+          <normal>EYE_CAP_GEN_0000_C0_000_NM</normal>
+          <material>EYE_CAP_GEN_0000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYEBROWS_000</drawable>
+          <albedo>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_EYEBROWS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_EYES_000</drawable>
+          <albedo>EYES_GEN_0000_C0_999_AB</albedo>
+          <normal>EYES_GEN_0000_C0_000_NM</normal>
+          <material>EYES_GEN_0000_C0_000_M</material>
+          <palette>METAPED_TINT_EYE</palette>
+          <tint0 value="3"/>
+          <tint1 value="48"/>
+          <tint2 value="42"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_mrsadler_fs1_hair_000</drawable>
+          <albedo>HAIR_GEN_999_C0_999_AB</albedo>
+          <normal>HAIR_GEN_999_C0_999_NM</normal>
+          <material>HAIR_GEN_999_C0_999_M</material>
+          <palette>METAPED_TINT_HAIR</palette>
+          <tint0 value="30"/>
+          <tint1 value="51"/>
+          <tint2 value="75"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HAT_000</drawable>
+          <albedo>CS_MRSADLER_FS1_HAT_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HAT_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HAT_000_C0_000_M</material>
+          <palette>METAPED_TINT_HAT</palette>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HEAD_000</drawable>
+          <albedo>CS_MRSADLER_FS1_HEAD_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HEAD_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HOLSTER_BELT_000</drawable>
+          <albedo>CS_MRSADLER_FS1_HOLSTER_BELT_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HOLSTER_BELT_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HOLSTER_BELT_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_HOLSTER_CUP_002</drawable>
+          <albedo>CS_MRSADLER_FS1_HOLSTER_CUP_002_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_HOLSTER_CUP_002_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_HOLSTER_CUP_002_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_NECKLACE_001</drawable>
+          <albedo>CS_MRSADLER_FS1_NECKLACE_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_NECKLACE_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_NECKLACE_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_NUDE_UPPER_004</drawable>
+          <albedo>CS_MRSADLER_FS1_NUDE_UPPER_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_NUDE_UPPER_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_NUDE_UPPER_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_PANTS_003</drawable>
+          <albedo>CS_MRSADLER_FS1_PANTS_003_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_PANTS_003_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_PANTS_003_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_RING_000</drawable>
+          <albedo>CS_MRSADLER_FS1_RING_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_RING_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_RING_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SHIRT_005</drawable>
+          <albedo>CS_MRSADLER_FS1_SHIRT_005_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SHIRT_005_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_SHIRT_005_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_SUSPENDERS_000</drawable>
+          <albedo>CS_MRSADLER_FS1_SUSPENDERS_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_SUSPENDERS_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_SUSPENDERS_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_TEETH_000</drawable>
+          <albedo>CS_MRSADLER_FS1_TEETH_000_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_TEETH_000_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_TEETH_000_C0_000_M</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.93500000"/>
+        </Item>
+        <Item>
+          <id value="9586"/>
+          <value value="-0.56000000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags>
+        <Item>no_gore_hand</Item>
+        <Item>no_gore_head</Item>
+      </tags>
+      <shopItems/>
+    </Item>
+    <Item>
+      <name>meta_wearable_blanket</name>
+      <ethnicity/>
+      <slodDwd/>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="0.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="false"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+        <Item>
+          <drawable>CS_MRSADLER_FS1_BLANKET_001</drawable>
+          <albedo>CS_MRSADLER_FS1_BLANKET_001_C0_000_AB</albedo>
+          <normal>CS_MRSADLER_FS1_BLANKET_001_C0_000_NM</normal>
+          <material>CS_MRSADLER_FS1_BLANKET_001_C0_000_M</material>
+          <palette/>
+          <tint0 value="255"/>
+          <tint1 value="255"/>
+          <tint2 value="255"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions/>
+      <subOutfits/>
+      <variations/>
+      <tags/>
+      <shopItems/>
+    </Item>
+  </outfits>
+  <voiceGroup/>
+  <pulverizeVfx/>
+  <goreType>NONE</goreType>
+  <type>MPT_FEMALE</type>
+  <version value="94"/>
+  <allowRandomExpressions value="false"/>
+</UNK_MEMBER_0x04BD672F>
