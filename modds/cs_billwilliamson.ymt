@@ -8,7 +8,7 @@
       <voiceGroup/>
       <damagePack/>
       <goreType/>
-      <scale value="1.045"/>
+      <scale value="1.035"/>
       <cutsceneScale value="0.00000000"/>
       <scaleRandomOffset value="0.00000000"/>
       <coatShine value="0.00000000"/>
@@ -235,7 +235,7 @@
       <voiceGroup/>
       <damagePack/>
       <goreType/>
-      <scale value="1.00000000"/>
+      <scale value="1.035"/>
       <cutsceneScale value="0.00000000"/>
       <scaleRandomOffset value="0.00000000"/>
       <coatShine value="0.00000000"/>
@@ -495,7 +495,7 @@
       <voiceGroup/>
       <damagePack/>
       <goreType/>
-      <scale value="1.00000000"/>
+      <scale value="1.035"/>
       <cutsceneScale value="0.00000000"/>
       <scaleRandomOffset value="0.00000000"/>
       <coatShine value="0.00000000"/>
@@ -737,7 +737,7 @@
       <voiceGroup/>
       <damagePack/>
       <goreType/>
-      <scale value="1.00000000"/>
+      <scale value="1.035"/>
       <cutsceneScale value="0.00000000"/>
       <scaleRandomOffset value="0.00000000"/>
       <coatShine value="0.00000000"/>
@@ -990,7 +990,7 @@
       <voiceGroup/>
       <damagePack/>
       <goreType/>
-      <scale value="1.00000000"/>
+      <scale value="1.035"/>
       <cutsceneScale value="0.00000000"/>
       <scaleRandomOffset value="0.00000000"/>
       <coatShine value="0.00000000"/>
@@ -1186,7 +1186,7 @@
       <voiceGroup/>
       <damagePack/>
       <goreType/>
-      <scale value="1.00000000"/>
+      <scale value="1.035"/>
       <cutsceneScale value="0.00000000"/>
       <scaleRandomOffset value="0.00000000"/>
       <coatShine value="0.00000000"/>
@@ -1552,7 +1552,7 @@
       <voiceGroup/>
       <damagePack/>
       <goreType/>
-      <scale value="1.00000000"/>
+      <scale value="1.035"/>
       <cutsceneScale value="0.00000000"/>
       <scaleRandomOffset value="0.00000000"/>
       <coatShine value="0.00000000"/>
@@ -1889,7 +1889,7 @@
       <voiceGroup/>
       <damagePack/>
       <goreType/>
-      <scale value="1.00000000"/>
+      <scale value="1.035"/>
       <cutsceneScale value="0.00000000"/>
       <scaleRandomOffset value="0.00000000"/>
       <coatShine value="0.00000000"/>
@@ -2079,7 +2079,7 @@
       <voiceGroup/>
       <damagePack/>
       <goreType/>
-      <scale value="1.00000000"/>
+      <scale value="1.035"/>
       <cutsceneScale value="0.00000000"/>
       <scaleRandomOffset value="0.00000000"/>
       <coatShine value="0.00000000"/>
@@ -2321,7 +2321,7 @@
       <voiceGroup/>
       <damagePack/>
       <goreType/>
-      <scale value="1.00000000"/>
+      <scale value="1.035"/>
       <cutsceneScale value="0.00000000"/>
       <scaleRandomOffset value="0.00000000"/>
       <coatShine value="0.00000000"/>
@@ -2549,7 +2549,7 @@
       <voiceGroup/>
       <damagePack/>
       <goreType/>
-      <scale value="1.00000000"/>
+      <scale value="1.035"/>
       <cutsceneScale value="0.00000000"/>
       <scaleRandomOffset value="0.00000000"/>
       <coatShine value="0.00000000"/>
@@ -2780,7 +2780,7 @@
       <voiceGroup/>
       <damagePack/>
       <goreType/>
-      <scale value="1.00000000"/>
+      <scale value="1.035"/>
       <cutsceneScale value="0.00000000"/>
       <scaleRandomOffset value="0.00000000"/>
       <coatShine value="0.00000000"/>
@@ -2989,7 +2989,7 @@
       <voiceGroup/>
       <damagePack/>
       <goreType/>
-      <scale value="1.00000000"/>
+      <scale value="1.035"/>
       <cutsceneScale value="0.00000000"/>
       <scaleRandomOffset value="0.00000000"/>
       <coatShine value="0.00000000"/>
@@ -3437,7 +3437,7 @@
       <voiceGroup/>
       <damagePack/>
       <goreType/>
-      <scale value="1.00000000"/>
+      <scale value="1.035"/>
       <cutsceneScale value="0.00000000"/>
       <scaleRandomOffset value="0.00000000"/>
       <coatShine value="0.00000000"/>
@@ -3624,7 +3624,7 @@
       <voiceGroup/>
       <damagePack/>
       <goreType/>
-      <scale value="1.00000000"/>
+      <scale value="1.035"/>
       <cutsceneScale value="0.00000000"/>
       <scaleRandomOffset value="0.00000000"/>
       <coatShine value="0.00000000"/>
@@ -3892,7 +3892,7 @@
       <voiceGroup/>
       <damagePack/>
       <goreType/>
-      <scale value="1.00000000"/>
+      <scale value="1.035"/>
       <cutsceneScale value="0.00000000"/>
       <scaleRandomOffset value="0.00000000"/>
       <coatShine value="0.00000000"/>
@@ -4020,7 +4020,7 @@
       <voiceGroup/>
       <damagePack/>
       <goreType/>
-      <scale value="1.00000000"/>
+      <scale value="1.035"/>
       <cutsceneScale value="0.00000000"/>
       <scaleRandomOffset value="0.00000000"/>
       <coatShine value="0.00000000"/>
@@ -4062,7 +4062,7 @@
       <voiceGroup/>
       <damagePack/>
       <goreType/>
-      <scale value="1.00000000"/>
+      <scale value="1.035"/>
       <cutsceneScale value="0.00000000"/>
       <scaleRandomOffset value="0.00000000"/>
       <coatShine value="0.00000000"/>
@@ -4104,7 +4104,7 @@
       <voiceGroup/>
       <damagePack/>
       <goreType/>
-      <scale value="1.00000000"/>
+      <scale value="1.035"/>
       <cutsceneScale value="0.00000000"/>
       <scaleRandomOffset value="0.00000000"/>
       <coatShine value="0.00000000"/>
@@ -4223,7 +4223,7 @@
       <voiceGroup/>
       <damagePack/>
       <goreType/>
-      <scale value="1.00000000"/>
+      <scale value="1.035"/>
       <cutsceneScale value="0.00000000"/>
       <scaleRandomOffset value="0.00000000"/>
       <coatShine value="0.00000000"/>
@@ -4262,7 +4262,7 @@
       <voiceGroup/>
       <damagePack/>
       <goreType/>
-      <scale value="1.00000000"/>
+      <scale value="1.035"/>
       <cutsceneScale value="0.00000000"/>
       <scaleRandomOffset value="0.00000000"/>
       <coatShine value="0.00000000"/>
